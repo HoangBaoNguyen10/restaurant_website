@@ -2,24 +2,21 @@ package com.hoangbao.restaurant_backend.entity;
 
 import com.hoangbao.restaurant_backend.enums.MembershipTier;
 import jakarta.persistence.*;
-import java.util.List;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
 
-import lombok.EqualsAndHashCode;
-import lombok.Getter;
-import lombok.Setter;
-
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
 @Entity
-@Getter
-@Setter
-@EqualsAndHashCode(of = { "accountId" })
 @Table(name = "customer_profiles")
 public class CustomerProfile {
-
     @Id
     @Column(name = "account_id")
-    private Integer accountId;
+    private Integer id;
 
-    @OneToOne
+    @OneToOne(fetch = FetchType.LAZY)
     @MapsId
     @JoinColumn(name = "account_id")
     private Account account;
@@ -27,21 +24,10 @@ public class CustomerProfile {
     @Column(name = "full_name", nullable = false, length = 100)
     private String fullName;
 
-    @Column(name = "loyalty_points")
-    private Integer loyaltyPoints;
+    @Column(name = "loyalty_points", columnDefinition = "INT DEFAULT 0")
+    private int loyaltyPoints = 0;
 
     @Enumerated(EnumType.STRING)
-    @Column(name = "membership_tier")
-    private MembershipTier membershipTier;
-
-    // Bidirectional relationship
-    @OneToMany(mappedBy = "customerAccount")
-    private List<Order> orders;
-
-    @OneToMany(mappedBy = "account")
-    private List<CustomerVoucher> customerVouchers;
-
-    @OneToMany(mappedBy = "account")
-    private List<PointHistory> pointHistories;
-
+    @Column(name = "membership_tier", columnDefinition = "ENUM('bronze', 'silver', 'gold', 'diamond') DEFAULT 'bronze'")
+    private MembershipTier membershipTier = MembershipTier.bronze;
 }

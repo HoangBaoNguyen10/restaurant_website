@@ -1,0 +1,4099 @@
+This file is a merged representation of the entire codebase, combined into a single document by Repomix.
+
+<file_summary>
+This section contains a summary of this file.
+
+<purpose>
+This file contains a packed representation of the entire repository's contents.
+It is designed to be easily consumable by AI systems for analysis, code review,
+or other automated processes.
+</purpose>
+
+<file_format>
+The content is organized as follows:
+1. This summary section
+2. Repository information
+3. Directory structure
+4. Repository files (if enabled)
+5. Multiple file entries, each consisting of:
+  - File path as an attribute
+  - Full contents of the file
+</file_format>
+
+<usage_guidelines>
+- This file should be treated as read-only. Any changes should be made to the
+  original repository files, not this packed version.
+- When processing this file, use the file path to distinguish
+  between different files in the repository.
+- Be aware that this file may contain sensitive information. Handle it with
+  the same level of security as you would the original repository.
+</usage_guidelines>
+
+<notes>
+- Some files may have been excluded based on .gitignore rules and Repomix's configuration
+- Binary files are not included in this packed representation. Please refer to the Repository Structure section for a complete list of file paths, including binary files
+- Files matching patterns in .gitignore are excluded
+- Files matching default ignore patterns are excluded
+- Files are sorted by Git change count (files with more changes are at the bottom)
+</notes>
+
+</file_summary>
+
+<directory_structure>
+.gitignore
+Backend/restaurant_backend/.gitattributes
+Backend/restaurant_backend/.gitignore
+Backend/restaurant_backend/.mvn/wrapper/maven-wrapper.properties
+Backend/restaurant_backend/mvnw
+Backend/restaurant_backend/mvnw.cmd
+Backend/restaurant_backend/pom.xml
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/config/SecurityConfig.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/AccountController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/AreaController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CategoryController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CustomerProfileController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CustomerVoucherController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/InvoiceController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/MenuItemController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderDetailController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderStatusLogController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/PaymentController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/PointHistoryController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/RestaurantTableController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/ShiftController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/StaffProfileController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/StaffShiftController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/VoucherController.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AccountResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AreaRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AreaResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CategoryResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CheckoutRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateAccountRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateCategoryRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateMenuItemRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateOrderRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateTableRequestDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/ErrorResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/InvoiceResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/MenuItemResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/OrderResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/TableResponseDTO.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Account.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Area.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Category.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/CustomerProfile.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/CustomerVoucher.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Invoice.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/MenuItem.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Order.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/OrderDetail.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/OrderStatusLog.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Payment.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/PointHistory.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/RestaurantTable.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Shift.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/StaffProfile.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/StaffShift.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Voucher.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/CategoryType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/CustomerVoucherStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/DeliveryStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/DiscountType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/MembershipTier.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderDetailServedStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderStatusLogType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentMethod.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PointActionType.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/Position.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/Role.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/StaffPosition.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/TableStatus.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/exception/GlobalExceptionHandler.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/exception/ResourceNotFoundException.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/AccountRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/AreaRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CategoryRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CustomerProfileRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CustomerVoucherRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/InvoiceRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/MenuItemRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderDetailRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderStatusLogRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/PaymentRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/PointHistoryRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/RestaurantTableRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/ShiftRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/StaffProfileRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/StaffShiftRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/VoucherRepository.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/RestaurantBackendApplication.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/AccountService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/AreaService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/CategoryService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/AccountServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/AreaServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/CategoryServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/InvoiceServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/MenuItemServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/OrderServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/RestaurantTableServiceImpl.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/InvoiceService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/MenuItemService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/OrderService.java
+Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/RestaurantTableService.java
+Backend/restaurant_backend/src/main/resources/application.properties
+Backend/restaurant_backend/src/test/java/com/hoangbao/restaurant_backend/RestaurantBackendApplicationTests.java
+Database/restaurant_db.sql
+README.md
+</directory_structure>
+
+<files>
+This section contains the contents of the repository's files.
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/config/SecurityConfig.java">
+package com.hoangbao.restaurant_backend.config;
+
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
+
+@Configuration
+public class SecurityConfig {
+    @Bean
+    public PasswordEncoder passwordEncoder() {
+        return new BCryptPasswordEncoder();
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AreaRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.Data;
+import java.math.BigDecimal;
+
+@Data
+public class AreaRequestDTO {
+    private String areaName;
+    private BigDecimal surchargePercent;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AreaResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import lombok.Data;
+import java.math.BigDecimal;
+import java.util.List;
+
+@Data
+public class AreaResponseDTO {
+    private Integer areaId;
+    private String areaName;
+    private BigDecimal surchargePercent;
+    private List<SimpleTableDTO> tables;
+
+    @Data
+    public static class SimpleTableDTO {
+        private Integer tableId;
+        private String tableNumber;
+        private Integer capacity;
+        private TableStatus status;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CategoryResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.CategoryType;
+import lombok.Data;
+
+@Data
+public class CategoryResponseDTO {
+    private Integer categoryId;
+    private String categoryName;
+    private CategoryType categoryType;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CheckoutRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.PaymentMethod;
+import lombok.Data;
+import java.math.BigDecimal;
+
+@Data
+public class CheckoutRequestDTO {
+    private Integer orderId;
+    private PaymentMethod paymentMethod;
+    private BigDecimal discountAmount;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateCategoryRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.CategoryType;
+import lombok.Data;
+
+@Data
+public class CreateCategoryRequestDTO {
+    private String categoryName;
+    private CategoryType categoryType;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateTableRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.Data;
+
+@Data
+public class CreateTableRequestDTO {
+    private Integer areaId;
+    private String tableNumber;
+    private Integer capacity;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/ErrorResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.time.LocalDateTime;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class ErrorResponseDTO {
+    private LocalDateTime timestamp;
+    private int status;
+    private String message;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/InvoiceResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.PaymentStatus;
+import lombok.Data;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+@Data
+public class InvoiceResponseDTO {
+    private Integer invoiceId;
+    private Integer orderId;
+    private BigDecimal subTotal;
+    private BigDecimal surchargeAmount;
+    private BigDecimal discountAmount;
+    private BigDecimal finalTotal;
+    private PaymentStatus paymentStatus;
+    private LocalDateTime createdAt;
+    private String paymentMethod;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/TableResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import lombok.Data;
+
+@Data
+public class TableResponseDTO {
+    private Integer tableId;
+    private String tableNumber;
+    private Integer capacity;
+    private TableStatus status;
+    private String areaName;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/Position.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum Position {
+    manager,
+    cashier,
+    waiter,
+    chef
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/exception/GlobalExceptionHandler.java">
+package com.hoangbao.restaurant_backend.exception;
+
+import com.hoangbao.restaurant_backend.dto.ErrorResponseDTO;
+import com.hoangbao.restaurant_backend.dto.ErrorResponseDTO;
+import org.springframework.http.HttpStatus;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.ExceptionHandler;
+import org.springframework.web.bind.annotation.RestControllerAdvice;
+import org.springframework.web.context.request.WebRequest;
+
+import java.time.LocalDateTime;
+
+@RestControllerAdvice
+public class GlobalExceptionHandler {
+
+    @ExceptionHandler(ResourceNotFoundException.class)
+    public ResponseEntity<ErrorResponseDTO> handleResourceNotFoundException(ResourceNotFoundException ex,
+            WebRequest request) {
+        ErrorResponseDTO errorResponse = new ErrorResponseDTO(
+                LocalDateTime.now(),
+                HttpStatus.NOT_FOUND.value(),
+                ex.getMessage());
+        return new ResponseEntity<>(errorResponse, HttpStatus.NOT_FOUND);
+    }
+
+    @ExceptionHandler(RuntimeException.class)
+    public ResponseEntity<ErrorResponseDTO> handleRuntimeException(RuntimeException ex, WebRequest request) {
+        // Các lỗi RuntimeException không được xử lý cụ thể sẽ được coi là lỗi server
+        // 500
+        ErrorResponseDTO errorResponse = new ErrorResponseDTO(
+                LocalDateTime.now(),
+                HttpStatus.INTERNAL_SERVER_ERROR.value(),
+                ex.getMessage() // Lấy thông điệp lỗi từ exception
+        );
+        return new ResponseEntity<>(errorResponse, HttpStatus.INTERNAL_SERVER_ERROR);
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/exception/ResourceNotFoundException.java">
+package com.hoangbao.restaurant_backend.exception;
+
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.ResponseStatus;
+
+@ResponseStatus(value = HttpStatus.NOT_FOUND)
+public class ResourceNotFoundException extends RuntimeException {
+    public ResourceNotFoundException(String message) {
+        super(message);
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/AccountService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.AccountResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateAccountRequestDTO;
+
+import java.util.List;
+
+public interface AccountService {
+    AccountResponseDTO createAccount(CreateAccountRequestDTO requestDTO);
+
+    List<AccountResponseDTO> getAll();
+
+    AccountResponseDTO getById(Integer id);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/AreaService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.AreaRequestDTO;
+import com.hoangbao.restaurant_backend.dto.AreaResponseDTO;
+import java.util.List;
+
+public interface AreaService {
+    AreaResponseDTO createArea(AreaRequestDTO areaRequestDTO);
+
+    List<AreaResponseDTO> getAllAreas();
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/CategoryService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.CategoryResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateCategoryRequestDTO;
+import com.hoangbao.restaurant_backend.entity.Category;
+
+import java.util.List;
+
+public interface CategoryService {
+    Category findById(Integer id);
+
+    CategoryResponseDTO createCategory(CreateCategoryRequestDTO requestDTO);
+
+    List<CategoryResponseDTO> getAllCategories();
+
+    CategoryResponseDTO getCategoryById(Integer id);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/AccountServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.AccountResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateAccountRequestDTO;
+import com.hoangbao.restaurant_backend.entity.Account;
+import com.hoangbao.restaurant_backend.entity.CustomerProfile;
+import com.hoangbao.restaurant_backend.entity.StaffProfile;
+import com.hoangbao.restaurant_backend.enums.Role;
+import com.hoangbao.restaurant_backend.exception.ResourceNotFoundException;
+import com.hoangbao.restaurant_backend.repository.AccountRepository;
+import com.hoangbao.restaurant_backend.repository.CustomerProfileRepository;
+import com.hoangbao.restaurant_backend.repository.StaffProfileRepository;
+import com.hoangbao.restaurant_backend.service.AccountService;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class AccountServiceImpl implements AccountService {
+
+    private final AccountRepository accountRepository;
+    private final CustomerProfileRepository customerProfileRepository;
+    private final StaffProfileRepository staffProfileRepository;
+    private final PasswordEncoder passwordEncoder;
+
+    public AccountServiceImpl(AccountRepository accountRepository,
+            CustomerProfileRepository customerProfileRepository,
+            StaffProfileRepository staffProfileRepository,
+            PasswordEncoder passwordEncoder) {
+        this.accountRepository = accountRepository;
+        this.customerProfileRepository = customerProfileRepository;
+        this.staffProfileRepository = staffProfileRepository;
+        this.passwordEncoder = passwordEncoder;
+    }
+
+    @Override
+    @Transactional
+    public AccountResponseDTO createAccount(CreateAccountRequestDTO requestDTO) {
+        if (accountRepository.existsByPhone(requestDTO.getPhone())) {
+            throw new IllegalStateException("Phone number already exists");
+        }
+        if (requestDTO.getEmail() != null && !requestDTO.getEmail().isEmpty()
+                && accountRepository.existsByEmail(requestDTO.getEmail())) {
+            throw new IllegalStateException("Email already exists");
+        }
+
+        Account account = new Account();
+        account.setPhone(requestDTO.getPhone());
+        account.setEmail(requestDTO.getEmail());
+        account.setPassword(passwordEncoder.encode(requestDTO.getPassword()));
+        account.setRole(requestDTO.getRole());
+
+        Account savedAccount = accountRepository.save(account);
+
+        if (requestDTO.getRole() == Role.customer) {
+            CustomerProfile customerProfile = new CustomerProfile();
+            customerProfile.setAccount(savedAccount);
+            customerProfile.setFullName(requestDTO.getFullName());
+            customerProfileRepository.save(customerProfile);
+        } else if (requestDTO.getRole() == Role.staff || requestDTO.getRole() == Role.admin) {
+            StaffProfile staffProfile = new StaffProfile();
+            staffProfile.setAccount(savedAccount);
+            staffProfile.setFullName(requestDTO.getFullName());
+            staffProfile.setPosition(requestDTO.getPosition());
+            staffProfile.setHireDate(requestDTO.getHireDate());
+            staffProfileRepository.save(staffProfile);
+        }
+
+        return mapToAccountResponseDTO(savedAccount);
+    }
+
+    @Override
+    public List<AccountResponseDTO> getAll() {
+        return accountRepository.findAll().stream().map(this::mapToAccountResponseDTO).collect(Collectors.toList());
+    }
+
+    @Override
+    public AccountResponseDTO getById(Integer id) {
+        Account account = accountRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Account not found with id: " + id));
+        return mapToAccountResponseDTO(account);
+    }
+
+    private AccountResponseDTO mapToAccountResponseDTO(Account account) {
+        AccountResponseDTO dto = new AccountResponseDTO();
+        dto.setAccountId(account.getId());
+        dto.setPhone(account.getPhone());
+        dto.setEmail(account.getEmail());
+        dto.setRole(account.getRole());
+        dto.setIsActive(account.isActive());
+        dto.setCreatedAt(account.getCreatedAt());
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/AreaServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.AreaRequestDTO;
+import com.hoangbao.restaurant_backend.dto.AreaResponseDTO;
+import com.hoangbao.restaurant_backend.entity.Area;
+import com.hoangbao.restaurant_backend.repository.AreaRepository;
+import com.hoangbao.restaurant_backend.service.AreaService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class AreaServiceImpl implements AreaService {
+
+    private final AreaRepository areaRepository;
+
+    @Autowired
+    public AreaServiceImpl(AreaRepository areaRepository) {
+        this.areaRepository = areaRepository;
+    }
+
+    @Override
+    public AreaResponseDTO createArea(AreaRequestDTO areaRequestDTO) {
+        Area area = new Area();
+        area.setAreaName(areaRequestDTO.getAreaName());
+        area.setSurchargePercent(areaRequestDTO.getSurchargePercent());
+        Area savedArea = areaRepository.save(area);
+        return mapToAreaResponseDTO(savedArea);
+    }
+
+    @Override
+    public List<AreaResponseDTO> getAllAreas() {
+        return areaRepository.findAll().stream()
+                .map(this::mapToAreaResponseDTO)
+                .collect(Collectors.toList());
+    }
+
+    private AreaResponseDTO mapToAreaResponseDTO(Area area) {
+        AreaResponseDTO dto = new AreaResponseDTO();
+        dto.setAreaId(area.getAreaId());
+        dto.setAreaName(area.getAreaName());
+        dto.setSurchargePercent(area.getSurchargePercent());
+        if (area.getRestaurantTables() != null) {
+            dto.setTables(area.getRestaurantTables().stream()
+                    .map(table -> {
+                        AreaResponseDTO.SimpleTableDTO tableDTO = new AreaResponseDTO.SimpleTableDTO();
+                        tableDTO.setTableId(table.getTableId());
+                        tableDTO.setTableNumber(table.getTableNumber());
+                        tableDTO.setCapacity(table.getCapacity());
+                        tableDTO.setStatus(table.getStatus());
+                        return tableDTO;
+                    })
+                    .collect(Collectors.toList()));
+        }
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/CategoryServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.CategoryResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateCategoryRequestDTO;
+import com.hoangbao.restaurant_backend.entity.Category;
+import com.hoangbao.restaurant_backend.exception.ResourceNotFoundException;
+import com.hoangbao.restaurant_backend.repository.CategoryRepository;
+import com.hoangbao.restaurant_backend.service.CategoryService;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class CategoryServiceImpl implements CategoryService {
+
+    private final CategoryRepository categoryRepository;
+
+    public CategoryServiceImpl(CategoryRepository categoryRepository) {
+        this.categoryRepository = categoryRepository;
+    }
+
+    @Override
+    public Category findById(Integer id) {
+        return categoryRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + id));
+    }
+
+    @Override
+    public CategoryResponseDTO createCategory(CreateCategoryRequestDTO requestDTO) {
+        Category category = new Category();
+        category.setCategoryName(requestDTO.getCategoryName());
+        category.setCategoryType(requestDTO.getCategoryType());
+
+        Category savedCategory = categoryRepository.save(category);
+
+        return mapToCategoryResponseDTO(savedCategory);
+    }
+
+    @Override
+    public List<CategoryResponseDTO> getAllCategories() {
+        return categoryRepository.findAll().stream()
+                .map(this::mapToCategoryResponseDTO)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    public CategoryResponseDTO getCategoryById(Integer id) {
+        Category category = categoryRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + id));
+        return mapToCategoryResponseDTO(category);
+    }
+
+    private CategoryResponseDTO mapToCategoryResponseDTO(Category category) {
+        CategoryResponseDTO dto = new CategoryResponseDTO();
+        dto.setCategoryId(category.getCategoryId());
+        dto.setCategoryName(category.getCategoryName());
+        dto.setCategoryType(category.getCategoryType());
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/InvoiceServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.CheckoutRequestDTO;
+import com.hoangbao.restaurant_backend.dto.InvoiceResponseDTO;
+import com.hoangbao.restaurant_backend.entity.*;
+import com.hoangbao.restaurant_backend.enums.OrderStatus;
+import com.hoangbao.restaurant_backend.enums.PaymentStatus;
+import com.hoangbao.restaurant_backend.enums.PaymentType;
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import com.hoangbao.restaurant_backend.repository.*;
+import com.hoangbao.restaurant_backend.service.InvoiceService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.math.BigDecimal;
+
+@Service
+public class InvoiceServiceImpl implements InvoiceService {
+
+    private final OrderRepository orderRepository;
+    private final InvoiceRepository invoiceRepository;
+    private final PaymentRepository paymentRepository;
+    private final RestaurantTableRepository tableRepository;
+
+    @Autowired
+    public InvoiceServiceImpl(OrderRepository orderRepository, InvoiceRepository invoiceRepository,
+            PaymentRepository paymentRepository, RestaurantTableRepository tableRepository) {
+        this.orderRepository = orderRepository;
+        this.invoiceRepository = invoiceRepository;
+        this.paymentRepository = paymentRepository;
+        this.tableRepository = tableRepository;
+    }
+
+    @Override
+    @Transactional
+    public InvoiceResponseDTO checkoutOrder(CheckoutRequestDTO request) {
+        // 1. Tìm Order và kiểm tra
+        Order order = orderRepository.findById(request.getOrderId())
+                .orElseThrow(() -> new RuntimeException("Order not found with id: " + request.getOrderId()));
+
+        if (order.getInvoice() != null) {
+            throw new IllegalStateException("Order has already been checked out.");
+        }
+
+        // 2. Tính toán các giá trị
+        BigDecimal subTotal = order.getOrderDetails().stream()
+                .map(detail -> detail.getPriceAtTime().multiply(new BigDecimal(detail.getQuantity())))
+                .reduce(BigDecimal.ZERO, BigDecimal::add);
+
+        BigDecimal surchargeAmount = BigDecimal.ZERO;
+        if (order.getTable() != null && order.getTable().getArea().getSurchargePercent() != null) {
+            BigDecimal surchargePercent = order.getTable().getArea().getSurchargePercent();
+            surchargeAmount = subTotal.multiply(surchargePercent.divide(new BigDecimal(100)));
+        }
+
+        BigDecimal discountAmount = request.getDiscountAmount() != null ? request.getDiscountAmount() : BigDecimal.ZERO;
+
+        BigDecimal finalTotal = subTotal.add(surchargeAmount).subtract(discountAmount);
+
+        // 3. Khởi tạo và lưu Invoice
+        Invoice invoice = new Invoice();
+        invoice.setOrder(order);
+        invoice.setSubTotal(subTotal);
+        invoice.setSurchargeAmount(surchargeAmount);
+        invoice.setDiscountAmount(discountAmount);
+        invoice.setFinalTotal(finalTotal);
+        invoice.setPaymentStatus(PaymentStatus.fully_paid);
+
+        Invoice savedInvoice = invoiceRepository.save(invoice);
+
+        // 4. Khởi tạo và lưu Payment
+        Payment payment = new Payment();
+        payment.setInvoice(savedInvoice);
+        payment.setAmount(finalTotal);
+        payment.setPaymentMethod(request.getPaymentMethod());
+        payment.setPaymentType(PaymentType.final_payment);
+
+        paymentRepository.save(payment);
+
+        // 5. Cập nhật trạng thái Order
+        order.setStatus(OrderStatus.completed);
+        orderRepository.save(order);
+
+        // 6. Cập nhật trạng thái Bàn (nếu có)
+        if (order.getTable() != null) {
+            RestaurantTable table = order.getTable();
+            table.setStatus(TableStatus.available);
+            tableRepository.save(table);
+        }
+
+        return mapToInvoiceResponseDTO(savedInvoice, request.getPaymentMethod());
+    }
+
+    private InvoiceResponseDTO mapToInvoiceResponseDTO(Invoice invoice,
+            com.hoangbao.restaurant_backend.enums.PaymentMethod paymentMethod) {
+        InvoiceResponseDTO dto = new InvoiceResponseDTO();
+        dto.setInvoiceId(invoice.getInvoiceId());
+        dto.setOrderId(invoice.getOrder().getOrderId());
+        dto.setSubTotal(invoice.getSubTotal());
+        dto.setSurchargeAmount(invoice.getSurchargeAmount());
+        dto.setDiscountAmount(invoice.getDiscountAmount());
+        dto.setFinalTotal(invoice.getFinalTotal());
+        dto.setPaymentStatus(invoice.getPaymentStatus());
+        dto.setCreatedAt(invoice.getCreatedAt());
+        dto.setPaymentMethod(paymentMethod.name());
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/MenuItemServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.CreateMenuItemRequestDTO;
+import com.hoangbao.restaurant_backend.dto.MenuItemResponseDTO;
+import com.hoangbao.restaurant_backend.entity.Category;
+import com.hoangbao.restaurant_backend.exception.ResourceNotFoundException;
+import com.hoangbao.restaurant_backend.entity.MenuItem;
+import com.hoangbao.restaurant_backend.repository.MenuItemRepository;
+import com.hoangbao.restaurant_backend.service.CategoryService;
+import com.hoangbao.restaurant_backend.service.MenuItemService;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class MenuItemServiceImpl implements MenuItemService {
+
+    private final MenuItemRepository menuItemRepository;
+    private final CategoryService categoryService;
+
+    public MenuItemServiceImpl(MenuItemRepository menuItemRepository, CategoryService categoryService) {
+        this.menuItemRepository = menuItemRepository;
+        this.categoryService = categoryService;
+    }
+
+    @Override
+    public MenuItemResponseDTO createMenuItem(CreateMenuItemRequestDTO requestDTO) {
+        // Tìm Category từ DB
+        Category category = categoryService.findById(requestDTO.getCategoryId());
+
+        // Map dữ liệu từ DTO sang Entity
+        MenuItem menuItem = new MenuItem();
+        menuItem.setItemName(requestDTO.getItemName());
+        menuItem.setDescriptionItem(requestDTO.getDescriptionItem());
+        menuItem.setPrice(requestDTO.getPrice());
+        menuItem.setCategory(category);
+        menuItem.setIsAvailable(true); // Mặc định là có sẵn
+
+        // Lưu vào DB
+        MenuItem savedMenuItem = menuItemRepository.save(menuItem);
+
+        // Map từ Entity đã lưu sang DTO để trả về
+        return mapToMenuItemResponseDTO(savedMenuItem);
+    }
+
+    @Override
+    public List<MenuItemResponseDTO> getAllMenuItems() {
+        return menuItemRepository.findAll().stream()
+                .map(this::mapToMenuItemResponseDTO)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    public MenuItemResponseDTO getMenuItemById(Integer id) {
+        MenuItem menuItem = menuItemRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Menu item not found with id: " + id));
+        return mapToMenuItemResponseDTO(menuItem);
+    }
+
+    // Hàm helper để chuyển đổi từ Entity sang DTO
+    private MenuItemResponseDTO mapToMenuItemResponseDTO(MenuItem menuItem) {
+        MenuItemResponseDTO dto = new MenuItemResponseDTO();
+        dto.setItemId(menuItem.getItemId());
+        dto.setItemName(menuItem.getItemName());
+        dto.setDescriptionItem(menuItem.getDescriptionItem());
+        dto.setPrice(menuItem.getPrice());
+        dto.setIsAvailable(menuItem.getIsAvailable());
+        dto.setCategoryId(menuItem.getCategory().getCategoryId());
+        dto.setCategoryName(menuItem.getCategory().getCategoryName());
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/OrderServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.CreateOrderRequestDTO;
+import com.hoangbao.restaurant_backend.dto.OrderResponseDTO;
+import com.hoangbao.restaurant_backend.entity.*;
+import com.hoangbao.restaurant_backend.enums.OrderDetailServedStatus;
+import com.hoangbao.restaurant_backend.enums.OrderStatus;
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import com.hoangbao.restaurant_backend.exception.ResourceNotFoundException;
+import com.hoangbao.restaurant_backend.repository.*;
+import com.hoangbao.restaurant_backend.service.OrderService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class OrderServiceImpl implements OrderService {
+
+    private final OrderRepository orderRepository;
+    private final RestaurantTableRepository tableRepository;
+    private final CustomerProfileRepository customerProfileRepository;
+    private final StaffProfileRepository staffProfileRepository;
+    private final MenuItemRepository menuItemRepository;
+    private final OrderDetailRepository orderDetailRepository;
+
+    @Autowired
+    public OrderServiceImpl(OrderRepository orderRepository, RestaurantTableRepository tableRepository,
+            CustomerProfileRepository customerProfileRepository, StaffProfileRepository staffProfileRepository,
+            MenuItemRepository menuItemRepository, OrderDetailRepository orderDetailRepository) {
+        this.orderRepository = orderRepository;
+        this.tableRepository = tableRepository;
+        this.customerProfileRepository = customerProfileRepository;
+        this.staffProfileRepository = staffProfileRepository;
+        this.menuItemRepository = menuItemRepository;
+        this.orderDetailRepository = orderDetailRepository;
+    }
+
+    @Override
+    @Transactional // Đảm bảo tất cả các thao tác DB trong hàm này đều thành công, hoặc sẽ rollback
+                   // hết
+    public OrderResponseDTO createOrder(CreateOrderRequestDTO requestDTO) {
+        // 1. Khởi tạo Entity Order và set các thông tin cơ bản
+        Order order = new Order();
+        order.setGuestCount(requestDTO.getGuestCount());
+        order.setSpecialRequest(requestDTO.getSpecialRequest());
+        order.setStatus(OrderStatus.seated); // Mặc định trạng thái
+
+        // 2. Lấy thông tin nhân viên tạo đơn (bắt buộc)
+        StaffProfile staff = staffProfileRepository.findById(requestDTO.getStaffAccountId())
+                .orElseThrow(() -> new ResourceNotFoundException(
+                        "Staff not found with id: " + requestDTO.getStaffAccountId()));
+        order.setOpenedByStaff(staff);
+
+        // 3. Xử lý bàn và loại đơn hàng
+        if (requestDTO.getTableId() != null) {
+            RestaurantTable table = tableRepository.findById(requestDTO.getTableId())
+                    .orElseThrow(
+                            () -> new ResourceNotFoundException("Table not found with id: " + requestDTO.getTableId()));
+            if (table.getStatus() != TableStatus.available) {
+                throw new IllegalStateException("Table " + table.getTableNumber() + " is not available.");
+            }
+            table.setStatus(TableStatus.occupied); // Đổi trạng thái bàn
+            tableRepository.save(table); // Lưu lại trạng thái mới của bàn
+            order.setTable(table);
+        } else {
+            // TODO: Xử lý cho đơn hàng giao đi (delivery) nếu cần
+        }
+
+        // 4. Xử lý khách hàng thân thiết (nếu có)
+        if (requestDTO.getCustomerAccountId() != null) {
+            CustomerProfile customer = customerProfileRepository.findById(requestDTO.getCustomerAccountId())
+                    .orElseThrow(() -> new ResourceNotFoundException(
+                            "Customer not found with id: " + requestDTO.getCustomerAccountId()));
+            order.setCustomerAccount(customer);
+        }
+
+        // 5. Lưu Order vào DB để lấy orderId
+        Order savedOrder = orderRepository.save(order);
+
+        // 6. Lặp qua danh sách items để tạo OrderDetail
+        List<OrderDetail> orderDetails = new ArrayList<>();
+        for (CreateOrderRequestDTO.OrderItemRequestDTO itemDTO : requestDTO.getItems()) {
+            MenuItem menuItem = menuItemRepository.findById(itemDTO.getItemId())
+                    .orElseThrow(
+                            () -> new ResourceNotFoundException("Menu item not found with id: " + itemDTO.getItemId()));
+
+            OrderDetail detail = new OrderDetail();
+            detail.setOrder(savedOrder);
+            detail.setItem(menuItem);
+            detail.setQuantity(itemDTO.getQuantity());
+            detail.setPriceAtTime(menuItem.getPrice()); // Lấy giá tại thời điểm order
+            detail.setServedStatus(OrderDetailServedStatus.pending); // Mặc định
+            detail.setAddedByStaff(staff); // Gán nhân viên đã thêm món
+
+            orderDetails.add(detail);
+        }
+
+        // 7. Lưu tất cả OrderDetail vào DB
+        orderDetailRepository.saveAll(orderDetails);
+        savedOrder.setOrderDetails(orderDetails); // Cập nhật lại list order detail cho order
+
+        // 8. Chuyển đổi sang DTO để trả về
+        return mapToOrderResponseDTO(savedOrder);
+    }
+
+    @Override
+    public List<OrderResponseDTO> getAll() {
+        return orderRepository.findAll().stream()
+                .map(this::mapToOrderResponseDTO)
+                .collect(Collectors.toList());
+    }
+
+    @Override
+    public OrderResponseDTO getById(Integer id) {
+        Order order = orderRepository.findById(id)
+                .orElseThrow(() -> new ResourceNotFoundException("Order not found with id: " + id));
+        return mapToOrderResponseDTO(order);
+    }
+
+    // Hàm helper để chuyển đổi từ Entity sang DTO
+    private OrderResponseDTO mapToOrderResponseDTO(Order order) {
+        OrderResponseDTO dto = new OrderResponseDTO();
+        dto.setOrderId(order.getOrderId());
+        if (order.getTable() != null) {
+            dto.setTableNumber(order.getTable().getTableNumber());
+        }
+        dto.setStatus(order.getStatus());
+        dto.setOrderType(order.getOrderType());
+        dto.setGuestCount(order.getGuestCount());
+        dto.setCreatedAt(order.getCreatedAt());
+
+        if (order.getOrderDetails() != null) {
+            dto.setOrderDetails(order.getOrderDetails().stream()
+                    .map(this::mapToOrderDetailResponseDTO)
+                    .collect(Collectors.toList()));
+        }
+
+        return dto;
+    }
+
+    private OrderResponseDTO.OrderDetailResponseDTO mapToOrderDetailResponseDTO(OrderDetail detail) {
+        OrderResponseDTO.OrderDetailResponseDTO dto = new OrderResponseDTO.OrderDetailResponseDTO();
+        dto.setDetailId(detail.getDetailId());
+        dto.setItemName(detail.getItem().getItemName());
+        dto.setQuantity(detail.getQuantity());
+        dto.setPriceAtTime(detail.getPriceAtTime());
+        // Tính thành tiền cho mỗi món
+        dto.setLineTotal(detail.getPriceAtTime().multiply(new BigDecimal(detail.getQuantity())));
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/impl/RestaurantTableServiceImpl.java">
+package com.hoangbao.restaurant_backend.service.impl;
+
+import com.hoangbao.restaurant_backend.dto.CreateTableRequestDTO;
+import com.hoangbao.restaurant_backend.dto.TableResponseDTO;
+import com.hoangbao.restaurant_backend.entity.Area;
+import com.hoangbao.restaurant_backend.entity.RestaurantTable;
+import com.hoangbao.restaurant_backend.exception.ResourceNotFoundException;
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import com.hoangbao.restaurant_backend.repository.AreaRepository;
+import com.hoangbao.restaurant_backend.repository.RestaurantTableRepository;
+import com.hoangbao.restaurant_backend.service.RestaurantTableService;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+import java.util.stream.Collectors;
+
+@Service
+public class RestaurantTableServiceImpl implements RestaurantTableService {
+
+    private final RestaurantTableRepository tableRepository;
+    private final AreaRepository areaRepository;
+
+    public RestaurantTableServiceImpl(RestaurantTableRepository tableRepository, AreaRepository areaRepository) {
+        this.tableRepository = tableRepository;
+        this.areaRepository = areaRepository;
+    }
+
+    @Override
+    public TableResponseDTO createTable(CreateTableRequestDTO dto) {
+        Area area = areaRepository.findById(dto.getAreaId())
+                .orElseThrow(() -> new ResourceNotFoundException("Area not found with id: " + dto.getAreaId()));
+
+        RestaurantTable table = new RestaurantTable();
+        table.setArea(area);
+        table.setTableNumber(dto.getTableNumber());
+        table.setCapacity(dto.getCapacity());
+        table.setStatus(TableStatus.available); // Mặc định status
+
+        RestaurantTable savedTable = tableRepository.save(table);
+        return mapToTableResponseDTO(savedTable);
+    }
+
+    @Override
+    public List<TableResponseDTO> getAllTables() {
+        return tableRepository.findAll().stream()
+                .map(this::mapToTableResponseDTO)
+                .collect(Collectors.toList());
+    }
+
+    private TableResponseDTO mapToTableResponseDTO(RestaurantTable table) {
+        TableResponseDTO dto = new TableResponseDTO();
+        dto.setTableId(table.getTableId());
+        dto.setTableNumber(table.getTableNumber());
+        dto.setCapacity(table.getCapacity());
+        dto.setStatus(table.getStatus());
+        dto.setAreaName(table.getArea().getAreaName());
+        return dto;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/InvoiceService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.CheckoutRequestDTO;
+import com.hoangbao.restaurant_backend.dto.InvoiceResponseDTO;
+
+public interface InvoiceService {
+    InvoiceResponseDTO checkoutOrder(CheckoutRequestDTO request);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/MenuItemService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.CreateMenuItemRequestDTO;
+import com.hoangbao.restaurant_backend.dto.MenuItemResponseDTO;
+
+import java.util.List;
+
+public interface MenuItemService {
+    MenuItemResponseDTO createMenuItem(CreateMenuItemRequestDTO requestDTO);
+
+    List<MenuItemResponseDTO> getAllMenuItems();
+
+    MenuItemResponseDTO getMenuItemById(Integer id);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/OrderService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.CreateOrderRequestDTO;
+import com.hoangbao.restaurant_backend.dto.OrderResponseDTO;
+
+import java.util.List;
+
+public interface OrderService {
+    OrderResponseDTO createOrder(CreateOrderRequestDTO requestDTO);
+
+    List<OrderResponseDTO> getAll();
+
+    OrderResponseDTO getById(Integer id);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/service/RestaurantTableService.java">
+package com.hoangbao.restaurant_backend.service;
+
+import com.hoangbao.restaurant_backend.dto.CreateTableRequestDTO;
+import com.hoangbao.restaurant_backend.dto.TableResponseDTO;
+import java.util.List;
+
+public interface RestaurantTableService {
+    TableResponseDTO createTable(CreateTableRequestDTO createTableRequestDTO);
+
+    List<TableResponseDTO> getAllTables();
+}
+</file>
+
+<file path=".gitignore">
+# ===================================================
+# Gitignore for Java / Spring Boot / Maven Projects
+# ===================================================
+
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# Package Files #
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+
+# Build directory
+/target/
+
+# IDE files & directories
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+
+# Secrets and environment-specific properties
+.env
+application-local.properties
+application-dev.properties
+
+# Generated code folder from Python script
+generated_code/
+
+# ===================================================
+# Node.js / Frontend
+# ===================================================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependency directories
+node_modules/
+</file>
+
+<file path="Backend/restaurant_backend/.gitattributes">
+/mvnw text eol=lf
+*.cmd text eol=crlf
+</file>
+
+<file path="Backend/restaurant_backend/.gitignore">
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+</file>
+
+<file path="Backend/restaurant_backend/.mvn/wrapper/maven-wrapper.properties">
+wrapperVersion=3.3.4
+distributionType=only-script
+distributionUrl=https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.16/apache-maven-3.9.16-bin.zip
+</file>
+
+<file path="Backend/restaurant_backend/mvnw">
+#!/bin/sh
+# ----------------------------------------------------------------------------
+# Licensed to the Apache Software Foundation (ASF) under one
+# or more contributor license agreements.  See the NOTICE file
+# distributed with this work for additional information
+# regarding copyright ownership.  The ASF licenses this file
+# to you under the Apache License, Version 2.0 (the
+# "License"); you may not use this file except in compliance
+# with the License.  You may obtain a copy of the License at
+#
+#    http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing,
+# software distributed under the License is distributed on an
+# "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+# KIND, either express or implied.  See the License for the
+# specific language governing permissions and limitations
+# under the License.
+# ----------------------------------------------------------------------------
+
+# ----------------------------------------------------------------------------
+# Apache Maven Wrapper startup batch script, version 3.3.4
+#
+# Optional ENV vars
+# -----------------
+#   JAVA_HOME - location of a JDK home dir, required when download maven via java source
+#   MVNW_REPOURL - repo url base for downloading maven distribution
+#   MVNW_USERNAME/MVNW_PASSWORD - user and password for downloading maven
+#   MVNW_VERBOSE - true: enable verbose log; debug: trace the mvnw script; others: silence the output
+# ----------------------------------------------------------------------------
+
+set -euf
+[ "${MVNW_VERBOSE-}" != debug ] || set -x
+
+# OS specific support.
+native_path() { printf %s\\n "$1"; }
+case "$(uname)" in
+CYGWIN* | MINGW*)
+  [ -z "${JAVA_HOME-}" ] || JAVA_HOME="$(cygpath --unix "$JAVA_HOME")"
+  native_path() { cygpath --path --windows "$1"; }
+  ;;
+esac
+
+# set JAVACMD and JAVACCMD
+set_java_home() {
+  # For Cygwin and MinGW, ensure paths are in Unix format before anything is touched
+  if [ -n "${JAVA_HOME-}" ]; then
+    if [ -x "$JAVA_HOME/jre/sh/java" ]; then
+      # IBM's JDK on AIX uses strange locations for the executables
+      JAVACMD="$JAVA_HOME/jre/sh/java"
+      JAVACCMD="$JAVA_HOME/jre/sh/javac"
+    else
+      JAVACMD="$JAVA_HOME/bin/java"
+      JAVACCMD="$JAVA_HOME/bin/javac"
+
+      if [ ! -x "$JAVACMD" ] || [ ! -x "$JAVACCMD" ]; then
+        echo "The JAVA_HOME environment variable is not defined correctly, so mvnw cannot run." >&2
+        echo "JAVA_HOME is set to \"$JAVA_HOME\", but \"\$JAVA_HOME/bin/java\" or \"\$JAVA_HOME/bin/javac\" does not exist." >&2
+        return 1
+      fi
+    fi
+  else
+    JAVACMD="$(
+      'set' +e
+      'unset' -f command 2>/dev/null
+      'command' -v java
+    )" || :
+    JAVACCMD="$(
+      'set' +e
+      'unset' -f command 2>/dev/null
+      'command' -v javac
+    )" || :
+
+    if [ ! -x "${JAVACMD-}" ] || [ ! -x "${JAVACCMD-}" ]; then
+      echo "The java/javac command does not exist in PATH nor is JAVA_HOME set, so mvnw cannot run." >&2
+      return 1
+    fi
+  fi
+}
+
+# hash string like Java String::hashCode
+hash_string() {
+  str="${1:-}" h=0
+  while [ -n "$str" ]; do
+    char="${str%"${str#?}"}"
+    h=$(((h * 31 + $(LC_CTYPE=C printf %d "'$char")) % 4294967296))
+    str="${str#?}"
+  done
+  printf %x\\n $h
+}
+
+verbose() { :; }
+[ "${MVNW_VERBOSE-}" != true ] || verbose() { printf %s\\n "${1-}"; }
+
+die() {
+  printf %s\\n "$1" >&2
+  exit 1
+}
+
+trim() {
+  # MWRAPPER-139:
+  #   Trims trailing and leading whitespace, carriage returns, tabs, and linefeeds.
+  #   Needed for removing poorly interpreted newline sequences when running in more
+  #   exotic environments such as mingw bash on Windows.
+  printf "%s" "${1}" | tr -d '[:space:]'
+}
+
+scriptDir="$(dirname "$0")"
+scriptName="$(basename "$0")"
+
+# parse distributionUrl and optional distributionSha256Sum, requires .mvn/wrapper/maven-wrapper.properties
+while IFS="=" read -r key value; do
+  case "${key-}" in
+  distributionUrl) distributionUrl=$(trim "${value-}") ;;
+  distributionSha256Sum) distributionSha256Sum=$(trim "${value-}") ;;
+  esac
+done <"$scriptDir/.mvn/wrapper/maven-wrapper.properties"
+[ -n "${distributionUrl-}" ] || die "cannot read distributionUrl property in $scriptDir/.mvn/wrapper/maven-wrapper.properties"
+
+case "${distributionUrl##*/}" in
+maven-mvnd-*bin.*)
+  MVN_CMD=mvnd.sh _MVNW_REPO_PATTERN=/maven/mvnd/
+  case "${PROCESSOR_ARCHITECTURE-}${PROCESSOR_ARCHITEW6432-}:$(uname -a)" in
+  *AMD64:CYGWIN* | *AMD64:MINGW*) distributionPlatform=windows-amd64 ;;
+  :Darwin*x86_64) distributionPlatform=darwin-amd64 ;;
+  :Darwin*arm64) distributionPlatform=darwin-aarch64 ;;
+  :Linux*x86_64*) distributionPlatform=linux-amd64 ;;
+  *)
+    echo "Cannot detect native platform for mvnd on $(uname)-$(uname -m), use pure java version" >&2
+    distributionPlatform=linux-amd64
+    ;;
+  esac
+  distributionUrl="${distributionUrl%-bin.*}-$distributionPlatform.zip"
+  ;;
+maven-mvnd-*) MVN_CMD=mvnd.sh _MVNW_REPO_PATTERN=/maven/mvnd/ ;;
+*) MVN_CMD="mvn${scriptName#mvnw}" _MVNW_REPO_PATTERN=/org/apache/maven/ ;;
+esac
+
+# apply MVNW_REPOURL and calculate MAVEN_HOME
+# maven home pattern: ~/.m2/wrapper/dists/{apache-maven-<version>,maven-mvnd-<version>-<platform>}/<hash>
+[ -z "${MVNW_REPOURL-}" ] || distributionUrl="$MVNW_REPOURL$_MVNW_REPO_PATTERN${distributionUrl#*"$_MVNW_REPO_PATTERN"}"
+distributionUrlName="${distributionUrl##*/}"
+distributionUrlNameMain="${distributionUrlName%.*}"
+distributionUrlNameMain="${distributionUrlNameMain%-bin}"
+MAVEN_USER_HOME="${MAVEN_USER_HOME:-${HOME}/.m2}"
+MAVEN_HOME="${MAVEN_USER_HOME}/wrapper/dists/${distributionUrlNameMain-}/$(hash_string "$distributionUrl")"
+
+exec_maven() {
+  unset MVNW_VERBOSE MVNW_USERNAME MVNW_PASSWORD MVNW_REPOURL || :
+  exec "$MAVEN_HOME/bin/$MVN_CMD" "$@" || die "cannot exec $MAVEN_HOME/bin/$MVN_CMD"
+}
+
+if [ -d "$MAVEN_HOME" ]; then
+  verbose "found existing MAVEN_HOME at $MAVEN_HOME"
+  exec_maven "$@"
+fi
+
+case "${distributionUrl-}" in
+*?-bin.zip | *?maven-mvnd-?*-?*.zip) ;;
+*) die "distributionUrl is not valid, must match *-bin.zip or maven-mvnd-*.zip, but found '${distributionUrl-}'" ;;
+esac
+
+# prepare tmp dir
+if TMP_DOWNLOAD_DIR="$(mktemp -d)" && [ -d "$TMP_DOWNLOAD_DIR" ]; then
+  clean() { rm -rf -- "$TMP_DOWNLOAD_DIR"; }
+  trap clean HUP INT TERM EXIT
+else
+  die "cannot create temp dir"
+fi
+
+mkdir -p -- "${MAVEN_HOME%/*}"
+
+# Download and Install Apache Maven
+verbose "Couldn't find MAVEN_HOME, downloading and installing it ..."
+verbose "Downloading from: $distributionUrl"
+verbose "Downloading to: $TMP_DOWNLOAD_DIR/$distributionUrlName"
+
+# select .zip or .tar.gz
+if ! command -v unzip >/dev/null; then
+  distributionUrl="${distributionUrl%.zip}.tar.gz"
+  distributionUrlName="${distributionUrl##*/}"
+fi
+
+# verbose opt
+__MVNW_QUIET_WGET=--quiet __MVNW_QUIET_CURL=--silent __MVNW_QUIET_UNZIP=-q __MVNW_QUIET_TAR=''
+[ "${MVNW_VERBOSE-}" != true ] || __MVNW_QUIET_WGET='' __MVNW_QUIET_CURL='' __MVNW_QUIET_UNZIP='' __MVNW_QUIET_TAR=v
+
+# normalize http auth
+case "${MVNW_PASSWORD:+has-password}" in
+'') MVNW_USERNAME='' MVNW_PASSWORD='' ;;
+has-password) [ -n "${MVNW_USERNAME-}" ] || MVNW_USERNAME='' MVNW_PASSWORD='' ;;
+esac
+
+if [ -z "${MVNW_USERNAME-}" ] && command -v wget >/dev/null; then
+  verbose "Found wget ... using wget"
+  wget ${__MVNW_QUIET_WGET:+"$__MVNW_QUIET_WGET"} "$distributionUrl" -O "$TMP_DOWNLOAD_DIR/$distributionUrlName" || die "wget: Failed to fetch $distributionUrl"
+elif [ -z "${MVNW_USERNAME-}" ] && command -v curl >/dev/null; then
+  verbose "Found curl ... using curl"
+  curl ${__MVNW_QUIET_CURL:+"$__MVNW_QUIET_CURL"} -f -L -o "$TMP_DOWNLOAD_DIR/$distributionUrlName" "$distributionUrl" || die "curl: Failed to fetch $distributionUrl"
+elif set_java_home; then
+  verbose "Falling back to use Java to download"
+  javaSource="$TMP_DOWNLOAD_DIR/Downloader.java"
+  targetZip="$TMP_DOWNLOAD_DIR/$distributionUrlName"
+  cat >"$javaSource" <<-END
+	public class Downloader extends java.net.Authenticator
+	{
+	  protected java.net.PasswordAuthentication getPasswordAuthentication()
+	  {
+	    return new java.net.PasswordAuthentication( System.getenv( "MVNW_USERNAME" ), System.getenv( "MVNW_PASSWORD" ).toCharArray() );
+	  }
+	  public static void main( String[] args ) throws Exception
+	  {
+	    setDefault( new Downloader() );
+	    java.nio.file.Files.copy( java.net.URI.create( args[0] ).toURL().openStream(), java.nio.file.Paths.get( args[1] ).toAbsolutePath().normalize() );
+	  }
+	}
+	END
+  # For Cygwin/MinGW, switch paths to Windows format before running javac and java
+  verbose " - Compiling Downloader.java ..."
+  "$(native_path "$JAVACCMD")" "$(native_path "$javaSource")" || die "Failed to compile Downloader.java"
+  verbose " - Running Downloader.java ..."
+  "$(native_path "$JAVACMD")" -cp "$(native_path "$TMP_DOWNLOAD_DIR")" Downloader "$distributionUrl" "$(native_path "$targetZip")"
+fi
+
+# If specified, validate the SHA-256 sum of the Maven distribution zip file
+if [ -n "${distributionSha256Sum-}" ]; then
+  distributionSha256Result=false
+  if [ "$MVN_CMD" = mvnd.sh ]; then
+    echo "Checksum validation is not supported for maven-mvnd." >&2
+    echo "Please disable validation by removing 'distributionSha256Sum' from your maven-wrapper.properties." >&2
+    exit 1
+  elif command -v sha256sum >/dev/null; then
+    if echo "$distributionSha256Sum  $TMP_DOWNLOAD_DIR/$distributionUrlName" | sha256sum -c - >/dev/null 2>&1; then
+      distributionSha256Result=true
+    fi
+  elif command -v shasum >/dev/null; then
+    if echo "$distributionSha256Sum  $TMP_DOWNLOAD_DIR/$distributionUrlName" | shasum -a 256 -c >/dev/null 2>&1; then
+      distributionSha256Result=true
+    fi
+  else
+    echo "Checksum validation was requested but neither 'sha256sum' or 'shasum' are available." >&2
+    echo "Please install either command, or disable validation by removing 'distributionSha256Sum' from your maven-wrapper.properties." >&2
+    exit 1
+  fi
+  if [ $distributionSha256Result = false ]; then
+    echo "Error: Failed to validate Maven distribution SHA-256, your Maven distribution might be compromised." >&2
+    echo "If you updated your Maven version, you need to update the specified distributionSha256Sum property." >&2
+    exit 1
+  fi
+fi
+
+# unzip and move
+if command -v unzip >/dev/null; then
+  unzip ${__MVNW_QUIET_UNZIP:+"$__MVNW_QUIET_UNZIP"} "$TMP_DOWNLOAD_DIR/$distributionUrlName" -d "$TMP_DOWNLOAD_DIR" || die "failed to unzip"
+else
+  tar xzf${__MVNW_QUIET_TAR:+"$__MVNW_QUIET_TAR"} "$TMP_DOWNLOAD_DIR/$distributionUrlName" -C "$TMP_DOWNLOAD_DIR" || die "failed to untar"
+fi
+
+# Find the actual extracted directory name (handles snapshots where filename != directory name)
+actualDistributionDir=""
+
+# First try the expected directory name (for regular distributions)
+if [ -d "$TMP_DOWNLOAD_DIR/$distributionUrlNameMain" ]; then
+  if [ -f "$TMP_DOWNLOAD_DIR/$distributionUrlNameMain/bin/$MVN_CMD" ]; then
+    actualDistributionDir="$distributionUrlNameMain"
+  fi
+fi
+
+# If not found, search for any directory with the Maven executable (for snapshots)
+if [ -z "$actualDistributionDir" ]; then
+  # enable globbing to iterate over items
+  set +f
+  for dir in "$TMP_DOWNLOAD_DIR"/*; do
+    if [ -d "$dir" ]; then
+      if [ -f "$dir/bin/$MVN_CMD" ]; then
+        actualDistributionDir="$(basename "$dir")"
+        break
+      fi
+    fi
+  done
+  set -f
+fi
+
+if [ -z "$actualDistributionDir" ]; then
+  verbose "Contents of $TMP_DOWNLOAD_DIR:"
+  verbose "$(ls -la "$TMP_DOWNLOAD_DIR")"
+  die "Could not find Maven distribution directory in extracted archive"
+fi
+
+verbose "Found extracted Maven distribution directory: $actualDistributionDir"
+printf %s\\n "$distributionUrl" >"$TMP_DOWNLOAD_DIR/$actualDistributionDir/mvnw.url"
+mv -- "$TMP_DOWNLOAD_DIR/$actualDistributionDir" "$MAVEN_HOME" || [ -d "$MAVEN_HOME" ] || die "fail to move MAVEN_HOME"
+
+clean || :
+exec_maven "$@"
+</file>
+
+<file path="Backend/restaurant_backend/mvnw.cmd">
+<# : batch portion
+@REM ----------------------------------------------------------------------------
+@REM Licensed to the Apache Software Foundation (ASF) under one
+@REM or more contributor license agreements.  See the NOTICE file
+@REM distributed with this work for additional information
+@REM regarding copyright ownership.  The ASF licenses this file
+@REM to you under the Apache License, Version 2.0 (the
+@REM "License"); you may not use this file except in compliance
+@REM with the License.  You may obtain a copy of the License at
+@REM
+@REM    http://www.apache.org/licenses/LICENSE-2.0
+@REM
+@REM Unless required by applicable law or agreed to in writing,
+@REM software distributed under the License is distributed on an
+@REM "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+@REM KIND, either express or implied.  See the License for the
+@REM specific language governing permissions and limitations
+@REM under the License.
+@REM ----------------------------------------------------------------------------
+
+@REM ----------------------------------------------------------------------------
+@REM Apache Maven Wrapper startup batch script, version 3.3.4
+@REM
+@REM Optional ENV vars
+@REM   MVNW_REPOURL - repo url base for downloading maven distribution
+@REM   MVNW_USERNAME/MVNW_PASSWORD - user and password for downloading maven
+@REM   MVNW_VERBOSE - true: enable verbose log; others: silence the output
+@REM ----------------------------------------------------------------------------
+
+@IF "%__MVNW_ARG0_NAME__%"=="" (SET __MVNW_ARG0_NAME__=%~nx0)
+@SET __MVNW_CMD__=
+@SET __MVNW_ERROR__=
+@SET __MVNW_PSMODULEP_SAVE=%PSModulePath%
+@SET PSModulePath=
+@FOR /F "usebackq tokens=1* delims==" %%A IN (`powershell -noprofile "& {$scriptDir='%~dp0'; $script='%__MVNW_ARG0_NAME__%'; icm -ScriptBlock ([Scriptblock]::Create((Get-Content -Raw '%~f0'))) -NoNewScope}"`) DO @(
+  IF "%%A"=="MVN_CMD" (set __MVNW_CMD__=%%B) ELSE IF "%%B"=="" (echo %%A) ELSE (echo %%A=%%B)
+)
+@SET PSModulePath=%__MVNW_PSMODULEP_SAVE%
+@SET __MVNW_PSMODULEP_SAVE=
+@SET __MVNW_ARG0_NAME__=
+@SET MVNW_USERNAME=
+@SET MVNW_PASSWORD=
+@IF NOT "%__MVNW_CMD__%"=="" ("%__MVNW_CMD__%" %*)
+@echo Cannot start maven from wrapper >&2 && exit /b 1
+@GOTO :EOF
+: end batch / begin powershell #>
+
+$ErrorActionPreference = "Stop"
+if ($env:MVNW_VERBOSE -eq "true") {
+  $VerbosePreference = "Continue"
+}
+
+# calculate distributionUrl, requires .mvn/wrapper/maven-wrapper.properties
+$distributionUrl = (Get-Content -Raw "$scriptDir/.mvn/wrapper/maven-wrapper.properties" | ConvertFrom-StringData).distributionUrl
+if (!$distributionUrl) {
+  Write-Error "cannot read distributionUrl property in $scriptDir/.mvn/wrapper/maven-wrapper.properties"
+}
+
+switch -wildcard -casesensitive ( $($distributionUrl -replace '^.*/','') ) {
+  "maven-mvnd-*" {
+    $USE_MVND = $true
+    $distributionUrl = $distributionUrl -replace '-bin\.[^.]*$',"-windows-amd64.zip"
+    $MVN_CMD = "mvnd.cmd"
+    break
+  }
+  default {
+    $USE_MVND = $false
+    $MVN_CMD = $script -replace '^mvnw','mvn'
+    break
+  }
+}
+
+# apply MVNW_REPOURL and calculate MAVEN_HOME
+# maven home pattern: ~/.m2/wrapper/dists/{apache-maven-<version>,maven-mvnd-<version>-<platform>}/<hash>
+if ($env:MVNW_REPOURL) {
+  $MVNW_REPO_PATTERN = if ($USE_MVND -eq $False) { "/org/apache/maven/" } else { "/maven/mvnd/" }
+  $distributionUrl = "$env:MVNW_REPOURL$MVNW_REPO_PATTERN$($distributionUrl -replace "^.*$MVNW_REPO_PATTERN",'')"
+}
+$distributionUrlName = $distributionUrl -replace '^.*/',''
+$distributionUrlNameMain = $distributionUrlName -replace '\.[^.]*$','' -replace '-bin$',''
+
+$MAVEN_M2_PATH = "$HOME/.m2"
+if ($env:MAVEN_USER_HOME) {
+  $MAVEN_M2_PATH = "$env:MAVEN_USER_HOME"
+}
+
+if (-not (Test-Path -Path $MAVEN_M2_PATH)) {
+    New-Item -Path $MAVEN_M2_PATH -ItemType Directory | Out-Null
+}
+
+$MAVEN_WRAPPER_DISTS = $null
+if ((Get-Item $MAVEN_M2_PATH).Target[0] -eq $null) {
+  $MAVEN_WRAPPER_DISTS = "$MAVEN_M2_PATH/wrapper/dists"
+} else {
+  $MAVEN_WRAPPER_DISTS = (Get-Item $MAVEN_M2_PATH).Target[0] + "/wrapper/dists"
+}
+
+$MAVEN_HOME_PARENT = "$MAVEN_WRAPPER_DISTS/$distributionUrlNameMain"
+$MAVEN_HOME_NAME = ([System.Security.Cryptography.SHA256]::Create().ComputeHash([byte[]][char[]]$distributionUrl) | ForEach-Object {$_.ToString("x2")}) -join ''
+$MAVEN_HOME = "$MAVEN_HOME_PARENT/$MAVEN_HOME_NAME"
+
+if (Test-Path -Path "$MAVEN_HOME" -PathType Container) {
+  Write-Verbose "found existing MAVEN_HOME at $MAVEN_HOME"
+  Write-Output "MVN_CMD=$MAVEN_HOME/bin/$MVN_CMD"
+  exit $?
+}
+
+if (! $distributionUrlNameMain -or ($distributionUrlName -eq $distributionUrlNameMain)) {
+  Write-Error "distributionUrl is not valid, must end with *-bin.zip, but found $distributionUrl"
+}
+
+# prepare tmp dir
+$TMP_DOWNLOAD_DIR_HOLDER = New-TemporaryFile
+$TMP_DOWNLOAD_DIR = New-Item -Itemtype Directory -Path "$TMP_DOWNLOAD_DIR_HOLDER.dir"
+$TMP_DOWNLOAD_DIR_HOLDER.Delete() | Out-Null
+trap {
+  if ($TMP_DOWNLOAD_DIR.Exists) {
+    try { Remove-Item $TMP_DOWNLOAD_DIR -Recurse -Force | Out-Null }
+    catch { Write-Warning "Cannot remove $TMP_DOWNLOAD_DIR" }
+  }
+}
+
+New-Item -Itemtype Directory -Path "$MAVEN_HOME_PARENT" -Force | Out-Null
+
+# Download and Install Apache Maven
+Write-Verbose "Couldn't find MAVEN_HOME, downloading and installing it ..."
+Write-Verbose "Downloading from: $distributionUrl"
+Write-Verbose "Downloading to: $TMP_DOWNLOAD_DIR/$distributionUrlName"
+
+$webclient = New-Object System.Net.WebClient
+if ($env:MVNW_USERNAME -and $env:MVNW_PASSWORD) {
+  $webclient.Credentials = New-Object System.Net.NetworkCredential($env:MVNW_USERNAME, $env:MVNW_PASSWORD)
+}
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+$webclient.DownloadFile($distributionUrl, "$TMP_DOWNLOAD_DIR/$distributionUrlName") | Out-Null
+
+# If specified, validate the SHA-256 sum of the Maven distribution zip file
+$distributionSha256Sum = (Get-Content -Raw "$scriptDir/.mvn/wrapper/maven-wrapper.properties" | ConvertFrom-StringData).distributionSha256Sum
+if ($distributionSha256Sum) {
+  if ($USE_MVND) {
+    Write-Error "Checksum validation is not supported for maven-mvnd. `nPlease disable validation by removing 'distributionSha256Sum' from your maven-wrapper.properties."
+  }
+  Import-Module $PSHOME\Modules\Microsoft.PowerShell.Utility -Function Get-FileHash
+  if ((Get-FileHash "$TMP_DOWNLOAD_DIR/$distributionUrlName" -Algorithm SHA256).Hash.ToLower() -ne $distributionSha256Sum) {
+    Write-Error "Error: Failed to validate Maven distribution SHA-256, your Maven distribution might be compromised. If you updated your Maven version, you need to update the specified distributionSha256Sum property."
+  }
+}
+
+# unzip and move
+Expand-Archive "$TMP_DOWNLOAD_DIR/$distributionUrlName" -DestinationPath "$TMP_DOWNLOAD_DIR" | Out-Null
+
+# Find the actual extracted directory name (handles snapshots where filename != directory name)
+$actualDistributionDir = ""
+
+# First try the expected directory name (for regular distributions)
+$expectedPath = Join-Path "$TMP_DOWNLOAD_DIR" "$distributionUrlNameMain"
+$expectedMvnPath = Join-Path "$expectedPath" "bin/$MVN_CMD"
+if ((Test-Path -Path $expectedPath -PathType Container) -and (Test-Path -Path $expectedMvnPath -PathType Leaf)) {
+  $actualDistributionDir = $distributionUrlNameMain
+}
+
+# If not found, search for any directory with the Maven executable (for snapshots)
+if (!$actualDistributionDir) {
+  Get-ChildItem -Path "$TMP_DOWNLOAD_DIR" -Directory | ForEach-Object {
+    $testPath = Join-Path $_.FullName "bin/$MVN_CMD"
+    if (Test-Path -Path $testPath -PathType Leaf) {
+      $actualDistributionDir = $_.Name
+    }
+  }
+}
+
+if (!$actualDistributionDir) {
+  Write-Error "Could not find Maven distribution directory in extracted archive"
+}
+
+Write-Verbose "Found extracted Maven distribution directory: $actualDistributionDir"
+Rename-Item -Path "$TMP_DOWNLOAD_DIR/$actualDistributionDir" -NewName $MAVEN_HOME_NAME | Out-Null
+try {
+  Move-Item -Path "$TMP_DOWNLOAD_DIR/$MAVEN_HOME_NAME" -Destination $MAVEN_HOME_PARENT | Out-Null
+} catch {
+  if (! (Test-Path -Path "$MAVEN_HOME" -PathType Container)) {
+    Write-Error "fail to move MAVEN_HOME"
+  }
+} finally {
+  try { Remove-Item $TMP_DOWNLOAD_DIR -Recurse -Force | Out-Null }
+  catch { Write-Warning "Cannot remove $TMP_DOWNLOAD_DIR" }
+}
+
+Write-Output "MVN_CMD=$MAVEN_HOME/bin/$MVN_CMD"
+</file>
+
+<file path="Backend/restaurant_backend/pom.xml">
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+	<modelVersion>4.0.0</modelVersion>
+	<parent>
+		<groupId>org.springframework.boot</groupId>
+		<artifactId>spring-boot-starter-parent</artifactId>
+		<version>3.5.16</version>
+		<relativePath/> <!-- lookup parent from repository -->
+	</parent>
+	<groupId>com.hoangbao</groupId>
+	<artifactId>restaurant_backend</artifactId>
+	<version>0.0.1-SNAPSHOT</version>
+	<name/>
+	<description/>
+	<url/>
+	<licenses>
+		<license/>
+	</licenses>
+	<developers>
+		<developer/>
+	</developers>
+	<scm>
+		<connection/>
+		<developerConnection/>
+		<tag/>
+		<url/>
+	</scm>
+	<properties>
+		<java.version>17</java.version>
+	</properties>
+	<dependencies>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-data-jpa</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-web</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-websocket</artifactId>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-security</artifactId>
+		</dependency>
+
+		<dependency>
+			<groupId>com.mysql</groupId>
+			<artifactId>mysql-connector-j</artifactId>
+			<scope>runtime</scope>
+		</dependency>
+		<dependency>
+			<groupId>org.projectlombok</groupId>
+			<artifactId>lombok</artifactId>
+			<optional>true</optional>
+		</dependency>
+		<dependency>
+			<groupId>org.springframework.boot</groupId>
+			<artifactId>spring-boot-starter-test</artifactId>
+			<scope>test</scope>
+		</dependency>
+	</dependencies>
+
+	<build>
+		<plugins>
+			<plugin>
+				<groupId>org.springframework.boot</groupId>
+				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<excludes>
+						<exclude>
+							<groupId>org.projectlombok</groupId>
+							<artifactId>lombok</artifactId>
+						</exclude>
+					</excludes>
+				</configuration>
+			</plugin>
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<executions>
+					<execution>
+						<id>default-compile</id>
+						<phase>compile</phase>
+						<goals>
+							<goal>compile</goal>
+						</goals>
+						<configuration>
+							<annotationProcessorPaths>
+								<path>
+									<groupId>org.projectlombok</groupId>
+									<artifactId>lombok</artifactId>
+								</path>
+							</annotationProcessorPaths>
+						</configuration>
+					</execution>
+					<execution>
+						<id>default-testCompile</id>
+						<phase>test-compile</phase>
+						<goals>
+							<goal>testCompile</goal>
+						</goals>
+						<configuration>
+							<annotationProcessorPaths>
+								<path>
+									<groupId>org.projectlombok</groupId>
+									<artifactId>lombok</artifactId>
+								</path>
+							</annotationProcessorPaths>
+						</configuration>
+					</execution>
+				</executions>
+			</plugin>
+		</plugins>
+	</build>
+
+</project>
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/AccountController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.AccountResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateAccountRequestDTO;
+import com.hoangbao.restaurant_backend.service.AccountService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/accounts")
+public class AccountController {
+
+    private final AccountService accountService;
+
+    // Constructor Injection: Best practice
+    @Autowired
+    public AccountController(AccountService accountService) {
+        this.accountService = accountService;
+    }
+
+    // TODO: Thêm xử lý ngoại lệ và phân quyền (ví dụ: chỉ Admin được xem tất cả)
+
+    @PostMapping
+    public ResponseEntity<AccountResponseDTO> createAccount(@RequestBody CreateAccountRequestDTO requestDTO) {
+        AccountResponseDTO createdAccount = accountService.createAccount(requestDTO);
+        // Trả về 201 Created cùng với URI của tài nguyên mới và thông tin tài khoản đã
+        // tạo
+        return ResponseEntity.created(URI.create("/api/v1/accounts/" + createdAccount.getAccountId()))
+                .body(createdAccount);
+    }
+
+    @GetMapping
+    public ResponseEntity<List<AccountResponseDTO>> getAll() {
+        return ResponseEntity.ok(accountService.getAll());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<AccountResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(accountService.getById(id));
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/AreaController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.AreaRequestDTO;
+import com.hoangbao.restaurant_backend.dto.AreaResponseDTO;
+import com.hoangbao.restaurant_backend.service.AreaService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/areas")
+@CrossOrigin(origins = "*")
+public class AreaController {
+
+    @Autowired
+    private AreaService areaService;
+
+    @PostMapping
+    public ResponseEntity<AreaResponseDTO> createArea(@RequestBody AreaRequestDTO areaRequestDTO) {
+        AreaResponseDTO createdArea = areaService.createArea(areaRequestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/areas/" + createdArea.getAreaId())).body(createdArea);
+    }
+
+    @GetMapping // Should return List<AreaResponseDTO>
+    public ResponseEntity<List<AreaResponseDTO>> getAll() {
+        return ResponseEntity.ok(areaService.getAllAreas());
+    }
+
+    // GET by ID is not requested, but can be added later if needed.
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CategoryController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.CategoryResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateCategoryRequestDTO;
+import com.hoangbao.restaurant_backend.service.CategoryService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/categories")
+@CrossOrigin(origins = "*")
+public class CategoryController {
+
+    private final CategoryService categoryService;
+
+    @Autowired
+    public CategoryController(CategoryService categoryService) {
+        this.categoryService = categoryService;
+    }
+
+    @PostMapping
+    public ResponseEntity<CategoryResponseDTO> createCategory(@RequestBody CreateCategoryRequestDTO requestDTO) {
+        CategoryResponseDTO createdCategory = categoryService.createCategory(requestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/categories/" + createdCategory.getCategoryId()))
+                .body(createdCategory);
+    }
+
+    @GetMapping
+    public ResponseEntity<List<CategoryResponseDTO>> getAll() {
+        return ResponseEntity.ok(categoryService.getAllCategories());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<CategoryResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(categoryService.getCategoryById(id));
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CustomerProfileController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.CustomerProfileService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/customer-profiles")
+public class CustomerProfileController {
+
+    // @Autowired
+    // private CustomerProfileService customerProfileService;
+
+    // TODO: Create DTOs for CustomerProfile
+
+    // @PutMapping("/{id}")
+    // public ResponseEntity<?> updateProfile(@PathVariable Integer id, @RequestBody
+    // Object updateProfileRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.ok().build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<CustomerProfileResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return CustomerProfileResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/CustomerVoucherController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.CustomerVoucherService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/customer-vouchers")
+public class CustomerVoucherController {
+
+    // @Autowired
+    // private CustomerVoucherService customerVoucherService;
+
+    // TODO: Create DTOs for CustomerVoucher
+
+    // @PostMapping("/assign")
+    // public ResponseEntity<?> assignVoucherToCustomer(@RequestBody Object
+    // assignVoucherRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.ok().build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<CustomerVoucherResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return CustomerVoucherResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/InvoiceController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.CheckoutRequestDTO;
+import com.hoangbao.restaurant_backend.dto.InvoiceResponseDTO;
+import com.hoangbao.restaurant_backend.service.InvoiceService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/invoices")
+@CrossOrigin(origins = "*")
+public class InvoiceController {
+
+    private final InvoiceService invoiceService;
+
+    @Autowired
+    public InvoiceController(InvoiceService invoiceService) {
+        this.invoiceService = invoiceService;
+    }
+
+    @PostMapping("/checkout")
+    public ResponseEntity<InvoiceResponseDTO> checkoutOrder(@RequestBody CheckoutRequestDTO request) {
+        return ResponseEntity.ok(invoiceService.checkoutOrder(request));
+    }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<InvoiceResponseDTO>
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return InvoiceResponseDTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/MenuItemController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.CreateMenuItemRequestDTO;
+import com.hoangbao.restaurant_backend.dto.MenuItemResponseDTO;
+import com.hoangbao.restaurant_backend.service.MenuItemService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/menu-items")
+@CrossOrigin(origins = "*")
+public class MenuItemController {
+
+    private final MenuItemService menuItemService;
+
+    @Autowired
+    public MenuItemController(MenuItemService menuItemService) {
+        this.menuItemService = menuItemService;
+    }
+
+    // TODO: Thêm phân quyền (ví dụ: chỉ Admin được tạo/sửa/xóa)
+
+    @PostMapping
+    public ResponseEntity<MenuItemResponseDTO> createMenuItem(@RequestBody CreateMenuItemRequestDTO requestDTO) {
+        MenuItemResponseDTO createdItem = menuItemService.createMenuItem(requestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/menu-items/" + createdItem.getItemId())).body(createdItem);
+    }
+
+    @GetMapping
+    public ResponseEntity<List<MenuItemResponseDTO>> getAll() {
+        return ResponseEntity.ok(menuItemService.getAllMenuItems());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<MenuItemResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(menuItemService.getMenuItemById(id));
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.CreateOrderRequestDTO;
+import com.hoangbao.restaurant_backend.dto.OrderResponseDTO;
+import com.hoangbao.restaurant_backend.service.OrderService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/orders")
+@CrossOrigin(origins = "*")
+public class OrderController {
+
+    private final OrderService orderService;
+
+    @Autowired
+    public OrderController(OrderService orderService) {
+        this.orderService = orderService;
+    }
+
+    // TODO: Thêm xử lý ngoại lệ
+
+    @PostMapping
+    public ResponseEntity<OrderResponseDTO> createOrder(@RequestBody CreateOrderRequestDTO requestDTO) {
+        OrderResponseDTO createdOrder = orderService.createOrder(requestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/orders/" + createdOrder.getOrderId())).body(createdOrder);
+    }
+
+    @GetMapping
+    public ResponseEntity<List<OrderResponseDTO>> getAll() {
+        return ResponseEntity.ok(orderService.getAll());
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<OrderResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(orderService.getById(id));
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderDetailController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.OrderDetailService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/order-details")
+public class OrderDetailController {
+
+    // @Autowired
+    // private OrderDetailService orderDetailService;
+
+    // TODO: Create DTOs for OrderDetail
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<OrderDetailResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return OrderDetailResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/OrderStatusLogController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.OrderStatusLogService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/order-status-logs")
+public class OrderStatusLogController {
+
+    // @Autowired
+    // private OrderStatusLogService orderStatusLogService;
+
+    // TODO: Create DTOs for OrderStatusLog
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<OrderStatusLogResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return OrderStatusLogResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/PaymentController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.PaymentService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/payments")
+public class PaymentController {
+
+    // @Autowired
+    // private PaymentService paymentService;
+
+    // TODO: Create DTOs for Payment
+
+    // @PostMapping
+    // public ResponseEntity<?> createPayment(@RequestBody Object
+    // createPaymentRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.status(201).build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<PaymentResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return PaymentResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/PointHistoryController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.PointHistoryService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/point-history")
+public class PointHistoryController {
+
+    // @Autowired
+    // private PointHistoryService pointHistoryService;
+
+    // TODO: Create DTOs for PointHistory
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<PointHistoryResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return PointHistoryResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/RestaurantTableController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+import com.hoangbao.restaurant_backend.dto.CreateTableRequestDTO;
+import com.hoangbao.restaurant_backend.dto.TableResponseDTO;
+import com.hoangbao.restaurant_backend.service.RestaurantTableService;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.net.URI;
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/restaurant-tables")
+@CrossOrigin(origins = "*")
+public class RestaurantTableController {
+
+    private final RestaurantTableService restaurantTableService;
+
+    @Autowired
+    public RestaurantTableController(RestaurantTableService restaurantTableService) {
+        this.restaurantTableService = restaurantTableService;
+    }
+
+    @PostMapping
+    public ResponseEntity<TableResponseDTO> createTable(@RequestBody CreateTableRequestDTO createTableRequestDTO) {
+        TableResponseDTO createdTable = restaurantTableService.createTable(createTableRequestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/restaurant-tables/" + createdTable.getTableId()))
+                .body(createdTable);
+    }
+
+    @GetMapping // Should return List<RestaurantTableResponseDTO>
+    public ResponseEntity<List<TableResponseDTO>> getAll() {
+        return ResponseEntity.ok(restaurantTableService.getAllTables());
+    }
+
+    // GET by ID is not requested, but can be added later if needed.
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/ShiftController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.ShiftService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/shifts")
+public class ShiftController {
+
+    // @Autowired
+    // private ShiftService shiftService;
+
+    // TODO: Create DTOs for Shift
+
+    // @PostMapping
+    // public ResponseEntity<?> createShift(@RequestBody Object
+    // createShiftRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.status(201).build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<ShiftResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return ShiftResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/StaffProfileController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.StaffProfileService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/staff-profiles")
+public class StaffProfileController {
+
+    // @Autowired
+    // private StaffProfileService staffProfileService;
+
+    // TODO: Create DTOs for StaffProfile
+
+    // @PutMapping("/{id}")
+    // public ResponseEntity<?> updateProfile(@PathVariable Integer id, @RequestBody
+    // Object updateProfileRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.ok().build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<StaffProfileResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return StaffProfileResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/StaffShiftController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.StaffShiftService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/staff-shifts")
+public class StaffShiftController {
+
+    // @Autowired
+    // private StaffShiftService staffShiftService;
+
+    // TODO: Create DTOs for StaffShift
+
+    // @PostMapping
+    // public ResponseEntity<?> createStaffShift(@RequestBody Object
+    // createStaffShiftRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.status(201).build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<StaffShiftResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return StaffShiftResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/controller/VoucherController.java">
+package com.hoangbao.restaurant_backend.controller;
+
+// import com.hoangbao.restaurant_backend.service.VoucherService;
+// import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
+
+@RestController
+@RequestMapping("/api/v1/vouchers")
+public class VoucherController {
+
+    // @Autowired
+    // private VoucherService voucherService;
+
+    // TODO: Create DTOs for Voucher
+
+    // @PostMapping
+    // public ResponseEntity<?> createVoucher(@RequestBody Object
+    // createVoucherRequestDTO) {
+    // // TODO: Implement in service layer
+    // return ResponseEntity.status(201).build();
+    // }
+
+    @GetMapping
+    public ResponseEntity<List<?>> getAll() { // Should return List<VoucherResponseDTO>
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+    @GetMapping("/{id}")
+    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return VoucherResponseDTO
+        // TODO: Chuyển đổi sang DTO
+        return ResponseEntity.ok().build();
+    }
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/AccountResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.Role;
+import lombok.Data;
+
+import java.time.LocalDateTime;
+
+// DTO để trả về thông tin tài khoản một cách an toàn (không có mật khẩu)
+@Data
+public class AccountResponseDTO {
+    private Integer accountId;
+    private String phone;
+    private String email;
+    private Role role;
+    private Boolean isActive;
+    private LocalDateTime createdAt;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateAccountRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.Position;
+import com.hoangbao.restaurant_backend.enums.Role;
+import lombok.Data;
+
+import java.time.LocalDate;
+
+// DTO để nhận yêu cầu tạo tài khoản mới từ client
+@Data
+public class CreateAccountRequestDTO {
+    private String phone;
+    private String email;
+    private String password;
+    private Role role;
+    private String fullName; // Cần thiết để tạo CustomerProfile hoặc StaffProfile tương ứng
+    private Position position; // Thêm cho Staff
+    private LocalDate hireDate; // Thêm cho Staff
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateMenuItemRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.Data;
+
+import java.math.BigDecimal;
+
+@Data
+public class CreateMenuItemRequestDTO {
+    private Integer categoryId;
+    private String itemName;
+    private String descriptionItem;
+    private BigDecimal price;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/CreateOrderRequestDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.Data;
+
+import java.util.List;
+
+@Data
+public class CreateOrderRequestDTO {
+    private Integer customerAccountId; // ID khách hàng thân thiết, có thể null
+    private Integer staffAccountId; // ID nhân viên tạo đơn, NOT NULL
+    private Integer tableId;
+    private Integer guestCount;
+    private String specialRequest;
+    private List<OrderItemRequestDTO> items;
+
+    // Lớp con để định nghĩa mỗi món hàng trong yêu cầu
+    @Data
+    public static class OrderItemRequestDTO {
+        private Integer itemId;
+        private Integer quantity;
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/MenuItemResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import lombok.Data;
+
+import java.math.BigDecimal;
+
+// DTO để hiển thị thông tin một món ăn cho client
+@Data
+public class MenuItemResponseDTO {
+    private Integer itemId;
+    private String itemName;
+    private String descriptionItem;
+    private BigDecimal price;
+    private Boolean isAvailable;
+    private Integer categoryId;
+    private String categoryName; // Trả về tên danh mục để client dễ hiển thị
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/dto/OrderResponseDTO.java">
+package com.hoangbao.restaurant_backend.dto;
+
+import com.hoangbao.restaurant_backend.enums.OrderStatus;
+import com.hoangbao.restaurant_backend.enums.OrderType;
+import lombok.Data;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.List;
+
+@Data
+public class OrderResponseDTO {
+    private Integer orderId;
+    private String tableNumber;
+    private OrderStatus status;
+    private OrderType orderType;
+    private Integer guestCount;
+    private LocalDateTime createdAt;
+    private List<OrderDetailResponseDTO> orderDetails;
+
+    // Lớp con để hiển thị chi tiết từng món trong đơn hàng
+    @Data
+    public static class OrderDetailResponseDTO {
+        private Integer detailId;
+        private String itemName;
+        private Integer quantity;
+        private BigDecimal priceAtTime;
+        private BigDecimal lineTotal; // Thành tiền (quantity * priceAtTime)
+    }
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Account.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.Role;
+import jakarta.persistence.*;
+import lombok.Data;
+import org.hibernate.annotations.CreationTimestamp;
+
+import java.time.LocalDateTime;
+
+@Data
+@Entity
+@Table(name = "accounts")
+public class Account {
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "account_id")
+    private Integer id;
+
+    @Column(name = "phone", nullable = false, unique = true, length = 15)
+    private String phone;
+
+    @Column(name = "email", unique = true, length = 100)
+    private String email;
+
+    @Column(name = "password", nullable = false)
+    private String password;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "role", nullable = false)
+    private Role role;
+
+    @Column(name = "is_active", columnDefinition = "BOOLEAN DEFAULT TRUE")
+    private boolean isActive = true;
+
+    @CreationTimestamp
+    @Column(name = "created_at", updatable = false)
+    private LocalDateTime createdAt;
+
+    @OneToOne(mappedBy = "account", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private CustomerProfile customerProfile;
+
+    @OneToOne(mappedBy = "account", cascade = CascadeType.ALL, fetch = FetchType.LAZY)
+    private StaffProfile staffProfile;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Area.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import jakarta.persistence.*;
+import java.math.BigDecimal;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "areaId" })
+@Table(name = "areas")
+public class Area {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "area_id")
+    private Integer areaId;
+
+    @Column(name = "area_name", nullable = false, unique = true, length = 50)
+    private String areaName;
+
+    @Column(name = "surcharge_percent", precision = 5, scale = 2)
+    private BigDecimal surchargePercent;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "area")
+    private List<RestaurantTable> restaurantTables;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Category.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.CategoryType;
+import jakarta.persistence.*;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "categoryId" })
+@Table(name = "categories")
+public class Category {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "category_id")
+    private Integer categoryId;
+
+    @Column(name = "category_name", nullable = false, unique = true, length = 50)
+    private String categoryName;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "category_type")
+    private CategoryType categoryType;
+
+    @OneToMany(mappedBy = "category")
+    private List<MenuItem> menuItems;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/CustomerProfile.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.MembershipTier;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Entity
+@Table(name = "customer_profiles")
+public class CustomerProfile {
+    @Id
+    @Column(name = "account_id")
+    private Integer id;
+
+    @OneToOne(fetch = FetchType.LAZY)
+    @MapsId
+    @JoinColumn(name = "account_id")
+    private Account account;
+
+    @Column(name = "full_name", nullable = false, length = 100)
+    private String fullName;
+
+    @Column(name = "loyalty_points", columnDefinition = "INT DEFAULT 0")
+    private int loyaltyPoints = 0;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "membership_tier", columnDefinition = "ENUM('bronze', 'silver', 'gold', 'diamond') DEFAULT 'bronze'")
+    private MembershipTier membershipTier = MembershipTier.bronze;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/CustomerVoucher.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.CustomerVoucherStatus;
+import jakarta.persistence.*;
+import java.time.LocalDateTime;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "customerVoucherId" })
+@Table(name = "customer_vouchers")
+public class CustomerVoucher {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "customer_voucher_id")
+    private Integer customerVoucherId;
+
+    @ManyToOne
+    @JoinColumn(name = "account_id")
+    private CustomerProfile account;
+
+    @ManyToOne
+    @JoinColumn(name = "voucher_id")
+    private Voucher voucher;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private CustomerVoucherStatus status;
+
+    @Column(name = "acquired_at", updatable = false)
+    private LocalDateTime acquiredAt;
+
+    @Column(name = "used_at")
+    private LocalDateTime usedAt;
+
+    @OneToMany(mappedBy = "customerVoucher")
+    private List<Invoice> invoices;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Invoice.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.PaymentStatus;
+import jakarta.persistence.*;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.hibernate.annotations.CreationTimestamp;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "invoiceId" })
+@Table(name = "invoices")
+public class Invoice {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "invoice_id")
+    private Integer invoiceId;
+
+    @OneToOne
+    @JoinColumn(name = "order_id", nullable = false, unique = true)
+    private Order order;
+
+    @ManyToOne
+    @JoinColumn(name = "customer_voucher_id")
+    private CustomerVoucher customerVoucher;
+
+    @Column(name = "sub_total", nullable = false, precision = 12, scale = 2)
+    private BigDecimal subTotal;
+
+    @Column(name = "surcharge_amount", precision = 12, scale = 2)
+    private BigDecimal surchargeAmount;
+
+    @Column(name = "discount_amount", precision = 12, scale = 2)
+    private BigDecimal discountAmount;
+
+    @Column(name = "final_total", nullable = false, precision = 12, scale = 2)
+    private BigDecimal finalTotal;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "payment_status")
+    private PaymentStatus paymentStatus;
+
+    @CreationTimestamp
+    @Column(name = "created_at", updatable = false)
+    private LocalDateTime createdAt;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "invoice")
+    private List<OrderDetail> orderDetails;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "invoice", cascade = CascadeType.ALL)
+    private List<Payment> payments;
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/MenuItem.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import jakarta.persistence.*;
+import java.util.List;
+import java.math.BigDecimal;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "itemId" })
+@Table(name = "menu_items")
+public class MenuItem {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "item_id")
+    private Integer itemId;
+
+    @ManyToOne
+    @JoinColumn(name = "category_id", nullable = false)
+    private Category category;
+
+    @Column(name = "item_name", nullable = false, length = 250)
+    private String itemName;
+
+    @Lob
+    @Column(name = "description_item")
+    private String descriptionItem;
+
+    @Column(nullable = false, precision = 10, scale = 2)
+    private BigDecimal price;
+
+    @Column(name = "is_available")
+    private Boolean isAvailable;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "item")
+    private List<OrderDetail> orderDetails;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Order.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.DeliveryStatus;
+import com.hoangbao.restaurant_backend.enums.OrderStatus;
+import com.hoangbao.restaurant_backend.enums.OrderType;
+import jakarta.persistence.*;
+import java.time.LocalDateTime;
+import java.util.List;
+
+import org.hibernate.annotations.CreationTimestamp;
+import org.hibernate.annotations.UpdateTimestamp;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "orderId" })
+@Table(name = "orders")
+public class Order {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "order_id")
+    private Integer orderId;
+
+    @ManyToOne
+    @JoinColumn(name = "customer_account_id")
+    private CustomerProfile customerAccount;
+
+    @ManyToOne
+    @JoinColumn(name = "table_id")
+    private RestaurantTable table;
+
+    @ManyToOne
+    @JoinColumn(name = "opened_by_staff_id")
+    private StaffProfile openedByStaff;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "order_type")
+    private OrderType orderType;
+
+    @Column(name = "reservation_time")
+    private LocalDateTime reservationTime;
+
+    @Column(name = "guest_count", nullable = false)
+    private Integer guestCount;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private OrderStatus status;
+
+    @Lob
+    @Column(name = "special_request")
+    private String specialRequest;
+
+    @Column(name = "delivery_address", length = 255)
+    private String deliveryAddress;
+
+    @Column(name = "delivery_phone", length = 15)
+    private String deliveryPhone;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "delivery_status")
+    private DeliveryStatus deliveryStatus;
+
+    @CreationTimestamp
+    @Column(name = "created_at", updatable = false)
+    private LocalDateTime createdAt;
+
+    @UpdateTimestamp
+    @Column(name = "updated_at")
+    private LocalDateTime updatedAt;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "order", cascade = CascadeType.ALL)
+    private List<OrderDetail> orderDetails;
+
+    @OneToOne(mappedBy = "order", cascade = CascadeType.ALL)
+    private Invoice invoice;
+
+    @OneToMany(mappedBy = "order", cascade = CascadeType.ALL)
+    private List<OrderStatusLog> statusLogs;
+
+    @OneToMany(mappedBy = "order")
+    private List<PointHistory> pointHistories;
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/OrderDetail.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.OrderDetailServedStatus;
+import jakarta.persistence.*;
+import java.math.BigDecimal;
+import org.hibernate.annotations.CreationTimestamp;
+import java.time.LocalDateTime;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "detailId" })
+@Table(name = "order_details")
+public class OrderDetail {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "detail_id")
+    private Integer detailId;
+
+    @ManyToOne
+    @JoinColumn(name = "order_id", nullable = false)
+    private Order order;
+
+    @ManyToOne
+    @JoinColumn(name = "invoice_id")
+    private Invoice invoice;
+
+    @ManyToOne
+    @JoinColumn(name = "item_id", nullable = false)
+    private MenuItem item;
+
+    @Column(nullable = false)
+    private Integer quantity;
+
+    @Column(name = "price_at_time", nullable = false, precision = 10, scale = 2)
+    private BigDecimal priceAtTime;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "served_status")
+    private OrderDetailServedStatus servedStatus;
+
+    @ManyToOne
+    @JoinColumn(name = "added_by_staff_id", nullable = false)
+    private StaffProfile addedByStaff;
+
+    @CreationTimestamp
+    @Column(name = "created_at", updatable = false)
+    private LocalDateTime createdAt;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/OrderStatusLog.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.OrderStatusLogType;
+import jakarta.persistence.*;
+import java.time.LocalDateTime;
+import org.hibernate.annotations.UpdateTimestamp;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "logId" })
+@Table(name = "order_status_logs")
+public class OrderStatusLog {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "log_id")
+    private Integer logId;
+
+    @ManyToOne
+    @JoinColumn(name = "order_id", nullable = false)
+    private Order order;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private OrderStatusLogType status;
+
+    @UpdateTimestamp
+    @Column(name = "updated_at")
+    private LocalDateTime updatedAt;
+
+    @ManyToOne
+    @JoinColumn(name = "updated_by_staff_id")
+    private StaffProfile updatedByStaff;
+
+    @Column(length = 255)
+    private String note;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Payment.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.PaymentMethod;
+import com.hoangbao.restaurant_backend.enums.PaymentType;
+import jakarta.persistence.*;
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+import org.hibernate.annotations.CreationTimestamp;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "paymentId" })
+@Table(name = "payments")
+public class Payment {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "payment_id")
+    private Integer paymentId;
+
+    @ManyToOne
+    @JoinColumn(name = "invoice_id", nullable = false)
+    private Invoice invoice;
+
+    @Column(nullable = false, precision = 12, scale = 2)
+    private BigDecimal amount;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "payment_method")
+    private PaymentMethod paymentMethod;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "payment_type")
+    private PaymentType paymentType;
+
+    @Column(name = "transaction_code", length = 100)
+    private String transactionCode;
+
+    @CreationTimestamp
+    @Column(name = "paid_at")
+    private LocalDateTime paidAt;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/PointHistory.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.PointActionType;
+import jakarta.persistence.*;
+import java.time.LocalDateTime;
+import org.hibernate.annotations.CreationTimestamp;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "historyId" })
+@Table(name = "point_history")
+public class PointHistory {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "history_id")
+    private Integer historyId;
+
+    @ManyToOne
+    @JoinColumn(name = "account_id", nullable = false)
+    private CustomerProfile account;
+
+    @ManyToOne
+    @JoinColumn(name = "order_id")
+    private Order order;
+
+    @Column(name = "points_changed", nullable = false)
+    private Integer pointsChanged;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "action_type")
+    private PointActionType actionType;
+
+    @Column(length = 255)
+    private String description;
+
+    @CreationTimestamp
+    @Column(name = "created_at", updatable = false)
+    private LocalDateTime createdAt;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/RestaurantTable.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.TableStatus;
+import jakarta.persistence.*;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "tableId" })
+@Table(name = "restaurant_tables")
+public class RestaurantTable {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "table_id")
+    private Integer tableId;
+
+    @ManyToOne
+    @JoinColumn(name = "area_id", nullable = false)
+    private Area area;
+
+    @Column(name = "table_number", nullable = false, unique = true, length = 20)
+    private String tableNumber;
+
+    @Column(nullable = false)
+    private Integer capacity;
+
+    @Enumerated(EnumType.STRING)
+    @Column(nullable = false)
+    private TableStatus status;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "table")
+    private List<Order> orders;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Shift.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import jakarta.persistence.*;
+import java.time.LocalTime;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "shiftId" })
+@Table(name = "shifts")
+public class Shift {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "shift_id")
+    private Integer shiftId;
+
+    @Column(name = "shift_name", nullable = false, length = 50)
+    private String shiftName;
+
+    @Column(name = "start_time", nullable = false)
+    private LocalTime startTime;
+
+    @Column(name = "end_time", nullable = false)
+    private LocalTime endTime;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "shift")
+    private List<StaffShift> staffShifts;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/StaffProfile.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.Position;
+import jakarta.persistence.*;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.math.BigDecimal;
+import java.time.LocalDate;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Entity
+@Table(name = "staff_profiles")
+public class StaffProfile {
+    @Id
+    @Column(name = "account_id")
+    private Integer id;
+
+    @OneToOne(fetch = FetchType.LAZY)
+    @MapsId
+    @JoinColumn(name = "account_id")
+    private Account account;
+
+    @Column(name = "full_name", nullable = false, length = 100)
+    private String fullName;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "position", nullable = false)
+    private Position position;
+
+    @Column(name = "hire_date", nullable = false)
+    private LocalDate hireDate;
+
+    @Column(name = "salary_rate", columnDefinition = "DECIMAL(10,2) DEFAULT 0")
+    private BigDecimal salaryRate = BigDecimal.ZERO;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/StaffShift.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import jakarta.persistence.*;
+import java.time.LocalDate;
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "staffShiftId" })
+@Table(name = "staff_shifts", uniqueConstraints = {
+        @UniqueConstraint(columnNames = { "account_id", "shift_id", "work_date" })
+})
+public class StaffShift {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "staff_shift_id")
+    private Integer staffShiftId;
+
+    @ManyToOne
+    @JoinColumn(name = "account_id", nullable = false)
+    private StaffProfile account;
+
+    @ManyToOne
+    @JoinColumn(name = "shift_id", nullable = false)
+    private Shift shift;
+
+    @Column(name = "work_date", nullable = false)
+    private LocalDate workDate;
+
+    @Column(name = "is_present")
+    private Boolean isPresent;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/entity/Voucher.java">
+package com.hoangbao.restaurant_backend.entity;
+
+import com.hoangbao.restaurant_backend.enums.DiscountType;
+import jakarta.persistence.*;
+import java.math.BigDecimal;
+import java.time.LocalDate;
+import java.util.List;
+
+import lombok.EqualsAndHashCode;
+import lombok.Getter;
+import lombok.Setter;
+
+@Entity
+@Getter
+@Setter
+@EqualsAndHashCode(of = { "voucherId" })
+@Table(name = "vouchers")
+public class Voucher {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name = "voucher_id")
+    private Integer voucherId;
+
+    @Column(name = "code_discount", nullable = false, unique = true, length = 50)
+    private String codeDiscount;
+
+    @Column(name = "discount_value", nullable = false, precision = 10, scale = 2)
+    private BigDecimal discountValue;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "discount_type")
+    private DiscountType discountType;
+
+    @Column(name = "point_cost")
+    private Integer pointCost;
+
+    @Column(name = "min_order_value", precision = 12, scale = 2)
+    private BigDecimal minOrderValue;
+
+    @Column(name = "usage_limit")
+    private Integer usageLimit;
+
+    @Column(name = "used_count", nullable = false)
+    private Integer usedCount;
+
+    @Column(name = "expiry_date", nullable = false)
+    private LocalDate expiryDate;
+
+    @Column(name = "is_active")
+    private Boolean isActive;
+
+    // Bidirectional relationship
+    @OneToMany(mappedBy = "voucher")
+    private List<CustomerVoucher> customerVouchers;
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/CategoryType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum CategoryType {
+    food, beverage, service
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/CustomerVoucherStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum CustomerVoucherStatus {
+    unused, used, expired
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/DeliveryStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum DeliveryStatus {
+    preparing, delivering, delivered, failed
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/DiscountType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum DiscountType {
+    percentage, fixed_amount
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/MembershipTier.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum MembershipTier {
+    bronze,
+    silver,
+    gold,
+    diamond
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderDetailServedStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum OrderDetailServedStatus {
+    pending, cooking, served
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum OrderStatus {
+    pending, seated, completed, cancelled
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderStatusLogType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum OrderStatusLogType {
+    pending, preparing, delivering, delivered, failed, cancelled
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/OrderType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum OrderType {
+    walk_in, reservation, delivery
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentMethod.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum PaymentMethod {
+    cash, credit_card, vnpay, momo
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum PaymentStatus {
+    unpaid, deposit_paid, fully_paid, refunded
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PaymentType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum PaymentType {
+    deposit, final_payment
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/PointActionType.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum PointActionType {
+    earn, spend, refund, admin_adjustment
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/Role.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum Role {
+	customer,
+	staff,
+	admin
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/StaffPosition.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum StaffPosition {
+    manager, cashier, waiter, chef
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/enums/TableStatus.java">
+package com.hoangbao.restaurant_backend.enums;
+
+public enum TableStatus {
+    available, reserved, occupied, maintenance
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/AccountRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Account;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+import java.util.Optional;
+
+public interface AccountRepository extends JpaRepository<Account, Integer> {
+    boolean existsByPhone(String phone);
+
+    boolean existsByEmail(String email);
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/AreaRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Area;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface AreaRepository extends JpaRepository<Area, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CategoryRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Category;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CategoryRepository extends JpaRepository<Category, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CustomerProfileRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.CustomerProfile;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CustomerProfileRepository extends JpaRepository<CustomerProfile, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/CustomerVoucherRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.CustomerVoucher;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface CustomerVoucherRepository extends JpaRepository<CustomerVoucher, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/InvoiceRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Invoice;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface InvoiceRepository extends JpaRepository<Invoice, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/MenuItemRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.MenuItem;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface MenuItemRepository extends JpaRepository<MenuItem, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderDetailRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.OrderDetail;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface OrderDetailRepository extends JpaRepository<OrderDetail, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Order;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface OrderRepository extends JpaRepository<Order, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/OrderStatusLogRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.OrderStatusLog;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface OrderStatusLogRepository extends JpaRepository<OrderStatusLog, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/PaymentRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Payment;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface PaymentRepository extends JpaRepository<Payment, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/PointHistoryRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.PointHistory;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface PointHistoryRepository extends JpaRepository<PointHistory, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/RestaurantTableRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.RestaurantTable;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface RestaurantTableRepository extends JpaRepository<RestaurantTable, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/ShiftRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Shift;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface ShiftRepository extends JpaRepository<Shift, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/StaffProfileRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.StaffProfile;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface StaffProfileRepository extends JpaRepository<StaffProfile, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/StaffShiftRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.StaffShift;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface StaffShiftRepository extends JpaRepository<StaffShift, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/repository/VoucherRepository.java">
+package com.hoangbao.restaurant_backend.repository;
+
+import com.hoangbao.restaurant_backend.entity.Voucher;
+import org.springframework.data.jpa.repository.JpaRepository;
+
+public interface VoucherRepository extends JpaRepository<Voucher, Integer> {
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/java/com/hoangbao/restaurant_backend/RestaurantBackendApplication.java">
+package com.hoangbao.restaurant_backend;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class RestaurantBackendApplication {
+
+	public static void main(String[] args) {
+		SpringApplication.run(RestaurantBackendApplication.class, args);
+	}
+
+}
+</file>
+
+<file path="Backend/restaurant_backend/src/main/resources/application.properties">
+# ket noi db
+spring.datasource.url=jdbc:mysql://localhost:3306/restaurant_db?serverTimezone=UTC&useSSL=false
+spring.datasource.username=root
+spring.datasource.password=NhB0359490221*
+
+# cau hinh hibbernate
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.MySQLDialect
+
+# cau hinh bao mat tam thoi
+spring.security.user.name=admin
+spring.security.user.password=admin
+</file>
+
+<file path="Backend/restaurant_backend/src/test/java/com/hoangbao/restaurant_backend/RestaurantBackendApplicationTests.java">
+package com.hoangbao.restaurant_backend;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class RestaurantBackendApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
+</file>
+
+<file path="Database/restaurant_db.sql">
+CREATE DATABASE restaurant_db DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE restaurant_db;
+
+-- =======================================================
+-- 1. QUẢN LÝ TÀI KHOẢN & NHÂN SỰ
+-- =======================================================
+CREATE TABLE accounts(
+    account_id INT AUTO_INCREMENT,
+    phone VARCHAR(15) NOT NULL UNIQUE,
+    email VARCHAR(100) UNIQUE,
+    password VARCHAR(255) NOT NULL,
+    role ENUM('customer', 'staff', 'admin') NOT NULL,
+    is_active BOOLEAN DEFAULT TRUE,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_accounts PRIMARY KEY (account_id)
+);
+
+CREATE TABLE customer_profiles(
+    account_id INT,
+    full_name VARCHAR(100) NOT NULL,
+    loyalty_points INT DEFAULT 0,
+    membership_tier ENUM('bronze', 'silver', 'gold', 'diamond') DEFAULT 'bronze',
+    CONSTRAINT pk_customer_profiles PRIMARY KEY (account_id),
+    CONSTRAINT fk_customer_account FOREIGN KEY (account_id) REFERENCES accounts(account_id) ON DELETE RESTRICT
+);
+
+CREATE TABLE staff_profiles(
+    account_id INT,
+    full_name VARCHAR(100) NOT NULL,
+    position ENUM('manager', 'cashier', 'waiter', 'chef') NOT NULL,
+    hire_date DATE NOT NULL,
+    salary_rate DECIMAL(10,2) DEFAULT 0,
+    CONSTRAINT pk_staff_profiles PRIMARY KEY (account_id),
+    CONSTRAINT fk_staff_account FOREIGN KEY (account_id) REFERENCES accounts(account_id) ON DELETE RESTRICT
+);
+
+-- =======================================================
+-- 2. QUẢN LÝ SƠ ĐỒ BÀN & MENU
+-- =======================================================
+CREATE TABLE areas(
+    area_id INT AUTO_INCREMENT,
+    area_name VARCHAR(50) NOT NULL UNIQUE,
+    surcharge_percent DECIMAL(5,2) DEFAULT 0.00,
+    CONSTRAINT pk_areas PRIMARY KEY (area_id)
+);
+
+CREATE TABLE restaurant_tables(
+    table_id INT AUTO_INCREMENT,
+    area_id INT NOT NULL,
+    table_number VARCHAR(20) NOT NULL UNIQUE,
+    capacity INT NOT NULL,
+    status ENUM('available', 'reserved', 'occupied', 'maintenance') DEFAULT 'available',
+    CONSTRAINT pk_restaurant_tables PRIMARY KEY (table_id),
+    CONSTRAINT fk_table_area FOREIGN KEY (area_id) REFERENCES areas(area_id) ON DELETE RESTRICT
+);
+
+CREATE TABLE categories(
+    category_id INT AUTO_INCREMENT,
+    category_name VARCHAR(50) NOT NULL UNIQUE,
+    category_type ENUM('food', 'beverage', 'service') DEFAULT 'food',
+    CONSTRAINT pk_categories PRIMARY KEY (category_id)
+);
+
+CREATE TABLE menu_items(
+    item_id INT AUTO_INCREMENT,
+    category_id INT NOT NULL,
+    item_name VARCHAR(250) NOT NULL,
+    description_item TEXT,
+    price DECIMAL(10,2) NOT NULL,
+    is_available BOOLEAN DEFAULT TRUE COMMENT 'Dùng để tắt món realtime khi Bếp báo hết hàng',
+    CONSTRAINT pk_menu_items PRIMARY KEY (item_id),
+    CONSTRAINT fk_menu_category FOREIGN KEY (category_id) REFERENCES categories(category_id) ON DELETE RESTRICT
+);
+
+-- =======================================================
+-- 3. QUẢN LÝ CA LÀM VIỆC & LOG TRẠNG THÁI ĐƠN HÀNG
+-- =======================================================
+CREATE TABLE shifts(
+    shift_id INT AUTO_INCREMENT,
+    shift_name VARCHAR(50) NOT NULL,
+    start_time TIME NOT NULL,
+    end_time TIME NOT NULL,
+    CONSTRAINT pk_shifts PRIMARY KEY (shift_id)
+);
+
+CREATE TABLE staff_shifts (
+    staff_shift_id INT AUTO_INCREMENT,
+    account_id INT NOT NULL,
+    shift_id INT NOT NULL,
+    work_date DATE NOT NULL,
+    is_present BOOLEAN DEFAULT FALSE,
+    CONSTRAINT pk_staff_shifts PRIMARY KEY (staff_shift_id),
+    CONSTRAINT fk_staffshift_staff FOREIGN KEY (account_id) REFERENCES staff_profiles(account_id) ON DELETE CASCADE,
+    CONSTRAINT fk_staffshift_shift FOREIGN KEY (shift_id) REFERENCES shifts(shift_id) ON DELETE CASCADE,
+    CONSTRAINT uq_staff_shift UNIQUE (account_id, shift_id, work_date)
+);
+
+-- =======================================================
+-- 4. QUẢN LÝ KHUYẾN MÃI (VOUCHER)
+-- =======================================================
+CREATE TABLE vouchers(
+    voucher_id INT AUTO_INCREMENT,
+    code_discount VARCHAR(50) NOT NULL UNIQUE,
+    discount_value DECIMAL(10,2) NOT NULL,
+    discount_type ENUM('percentage', 'fixed_amount') DEFAULT 'percentage',
+    point_cost INT DEFAULT 0,
+    min_order_value DECIMAL(12,2) DEFAULT 0,
+    usage_limit INT NULL,
+    used_count INT DEFAULT 0,
+    expiry_date DATE NOT NULL,
+    is_active BOOLEAN DEFAULT TRUE,
+    CONSTRAINT pk_vouchers PRIMARY KEY (voucher_id)
+);
+
+CREATE TABLE customer_vouchers (
+    customer_voucher_id INT AUTO_INCREMENT,
+    account_id INT NOT NULL,
+    voucher_id INT NOT NULL,
+    status ENUM('unused', 'used', 'expired') DEFAULT 'unused',
+    acquired_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    used_at TIMESTAMP NULL,
+    CONSTRAINT pk_customer_vouchers PRIMARY KEY (customer_voucher_id),
+    CONSTRAINT fk_cv_customer FOREIGN KEY (account_id) REFERENCES customer_profiles(account_id) ON DELETE CASCADE,
+    CONSTRAINT fk_cv_voucher FOREIGN KEY (voucher_id) REFERENCES vouchers(voucher_id) ON DELETE CASCADE
+);
+
+-- =======================================================
+-- 5. NGHIỆP VỤ CỐT LÕI: ORDER & THANH TOÁN
+-- =======================================================
+CREATE TABLE orders (
+    order_id INT AUTO_INCREMENT,
+    customer_account_id INT NULL COMMENT 'NULL nếu là khách vãng lai',
+    table_id INT NULL COMMENT 'NULL nếu là đơn Delivery',
+    opened_by_staff_id INT NULL,
+    order_type ENUM('walk_in', 'reservation', 'delivery') DEFAULT 'walk_in',
+    reservation_time DATETIME NULL,
+    guest_count INT NOT NULL DEFAULT 1,
+    status ENUM('pending', 'seated', 'completed', 'cancelled') DEFAULT 'seated',
+    special_request TEXT,
+    delivery_address VARCHAR(255) NULL,
+    delivery_phone VARCHAR(15) NULL,
+    delivery_status ENUM('preparing', 'delivering', 'delivered', 'failed') NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+    CONSTRAINT pk_orders PRIMARY KEY (order_id),
+    CONSTRAINT fk_order_customer FOREIGN KEY (customer_account_id) REFERENCES customer_profiles(account_id) ON DELETE SET NULL,
+    CONSTRAINT fk_order_table FOREIGN KEY (table_id) REFERENCES restaurant_tables(table_id) ON DELETE SET NULL,
+    CONSTRAINT fk_order_staff FOREIGN KEY (opened_by_staff_id) REFERENCES staff_profiles(account_id) ON DELETE SET NULL
+);
+
+CREATE TABLE order_status_logs (
+    log_id INT AUTO_INCREMENT,
+    order_id INT NOT NULL,
+    status ENUM('pending', 'preparing', 'delivering', 'delivered', 'failed', 'cancelled') NOT NULL,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_by_staff_id INT NULL,
+    note VARCHAR(255) NULL,
+    CONSTRAINT pk_order_logs PRIMARY KEY (log_id),
+    CONSTRAINT fk_log_order FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE CASCADE,
+    CONSTRAINT fk_log_staff FOREIGN KEY (updated_by_staff_id) REFERENCES staff_profiles(account_id) ON DELETE SET NULL
+);
+
+CREATE TABLE invoices (
+    invoice_id INT AUTO_INCREMENT,
+    order_id INT NOT NULL,
+    customer_voucher_id INT NULL,
+    sub_total DECIMAL(12,2) NOT NULL,
+    surcharge_amount DECIMAL(12,2) DEFAULT 0,
+    discount_amount DECIMAL(12,2) DEFAULT 0,
+    final_total DECIMAL(12,2) NOT NULL,
+    payment_status ENUM('unpaid', 'deposit_paid', 'fully_paid', 'refunded') DEFAULT 'unpaid',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_invoices PRIMARY KEY (invoice_id),
+    CONSTRAINT fk_invoice_order FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE CASCADE,
+    CONSTRAINT fk_invoice_voucher FOREIGN KEY (customer_voucher_id) REFERENCES customer_vouchers(customer_voucher_id) ON DELETE SET NULL
+);
+
+CREATE TABLE order_details (
+    detail_id INT AUTO_INCREMENT,
+    order_id INT NOT NULL,
+    invoice_id INT NULL,
+    item_id INT NOT NULL,
+    quantity INT NOT NULL CHECK (quantity > 0),
+    price_at_time DECIMAL(10,2) NOT NULL,
+    served_status ENUM('pending', 'cooking', 'served') DEFAULT 'pending',
+    added_by_staff_id INT NOT NULL,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_order_details PRIMARY KEY (detail_id),
+    CONSTRAINT fk_detail_order FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE CASCADE,
+    CONSTRAINT fk_detail_invoice FOREIGN KEY (invoice_id) REFERENCES invoices(invoice_id) ON DELETE SET NULL,
+    CONSTRAINT fk_detail_item FOREIGN KEY (item_id) REFERENCES menu_items(item_id) ON DELETE RESTRICT,
+    CONSTRAINT fk_detail_added_by FOREIGN KEY (added_by_staff_id) REFERENCES staff_profiles(account_id) ON DELETE RESTRICT
+);
+
+CREATE TABLE payments (
+    payment_id INT AUTO_INCREMENT,
+    invoice_id INT NOT NULL,
+    amount DECIMAL(12,2) NOT NULL,
+    payment_method ENUM('cash', 'credit_card', 'vnpay', 'momo') NOT NULL,
+    payment_type ENUM('deposit', 'final_payment') NOT NULL,
+    transaction_code VARCHAR(100) NULL,
+    paid_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_payments PRIMARY KEY (payment_id),
+    CONSTRAINT fk_payment_invoice FOREIGN KEY (invoice_id) REFERENCES invoices(invoice_id) ON DELETE CASCADE
+);
+
+CREATE TABLE point_history (
+    history_id INT AUTO_INCREMENT,
+    account_id INT NOT NULL,
+    order_id INT NULL,
+    points_changed INT NOT NULL,
+    action_type ENUM('earn', 'spend', 'refund', 'admin_adjustment') NOT NULL,
+    description VARCHAR(255),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    CONSTRAINT pk_point_history PRIMARY KEY (history_id),
+    CONSTRAINT fk_pointhistory_customer FOREIGN KEY (account_id) REFERENCES customer_profiles(account_id) ON DELETE CASCADE,
+    CONSTRAINT fk_pointhistory_order FOREIGN KEY (order_id) REFERENCES orders(order_id) ON DELETE SET NULL
+);
+
+-- Dùng để tìm nhanh đơn hàng theo thời gian (khi Admin xem báo cáo doanh thu)
+CREATE INDEX idx_order_created_at ON orders(created_at);
+
+-- Dùng để tìm nhanh lịch sử điểm thưởng của khách hàng
+CREATE INDEX idx_point_history_account ON point_history(account_id);
+
+-- Dùng để tìm nhanh các chi tiết đơn hàng thuộc về một hóa đơn cụ thể (tối ưu khi tách bill)
+CREATE INDEX idx_order_details_invoice ON order_details(invoice_id);
+
+-- Dùng để tìm nhanh các đơn đặt bàn theo khung giờ
+CREATE INDEX idx_order_reservation_time ON orders(reservation_time);
+</file>
+
+<file path="README.md">
+# Restaurant Website Project
+</file>
+
+</files>

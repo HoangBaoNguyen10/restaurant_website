@@ -1,38 +1,39 @@
 package com.hoangbao.restaurant_backend.controller;
 
-// import com.hoangbao.restaurant_backend.service.RestaurantTableService;
-// import org.springframework.beans.factory.annotation.Autowired;
+import com.hoangbao.restaurant_backend.dto.CreateTableRequestDTO;
+import com.hoangbao.restaurant_backend.dto.TableResponseDTO;
+import com.hoangbao.restaurant_backend.service.RestaurantTableService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.net.URI;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/restaurant-tables")
+@CrossOrigin(origins = "*")
 public class RestaurantTableController {
 
-    // @Autowired
-    // private RestaurantTableService restaurantTableService;
+    private final RestaurantTableService restaurantTableService;
 
-    // TODO: Create DTOs for RestaurantTable
-
-    // @PostMapping
-    // public ResponseEntity<?> createTable(@RequestBody Object
-    // createTableRequestDTO) {
-    // // TODO: Implement in service layer
-    // return ResponseEntity.status(201).build();
-    // }
-
-    @GetMapping
-    public ResponseEntity<List<?>> getAll() { // Should return List<RestaurantTableResponseDTO>
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    @Autowired
+    public RestaurantTableController(RestaurantTableService restaurantTableService) {
+        this.restaurantTableService = restaurantTableService;
     }
 
-    @GetMapping("/{id}")
-    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return RestaurantTableResponseDTO
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    @PostMapping
+    public ResponseEntity<TableResponseDTO> createTable(@RequestBody CreateTableRequestDTO createTableRequestDTO) {
+        TableResponseDTO createdTable = restaurantTableService.createTable(createTableRequestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/restaurant-tables/" + createdTable.getTableId()))
+                .body(createdTable);
     }
+
+    @GetMapping // Should return List<RestaurantTableResponseDTO>
+    public ResponseEntity<List<TableResponseDTO>> getAll() {
+        return ResponseEntity.ok(restaurantTableService.getAllTables());
+    }
+
+    // GET by ID is not requested, but can be added later if needed.
 
 }

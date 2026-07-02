@@ -1,38 +1,42 @@
 package com.hoangbao.restaurant_backend.controller;
 
-// import com.hoangbao.restaurant_backend.service.CategoryService;
-// import org.springframework.beans.factory.annotation.Autowired;
+import com.hoangbao.restaurant_backend.dto.CategoryResponseDTO;
+import com.hoangbao.restaurant_backend.dto.CreateCategoryRequestDTO;
+import com.hoangbao.restaurant_backend.service.CategoryService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.net.URI;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/categories")
+@CrossOrigin(origins = "*")
 public class CategoryController {
 
-    // @Autowired
-    // private CategoryService categoryService;
+    private final CategoryService categoryService;
 
-    // TODO: Create DTOs for Category
+    @Autowired
+    public CategoryController(CategoryService categoryService) {
+        this.categoryService = categoryService;
+    }
 
-    // @PostMapping
-    // public ResponseEntity<?> createCategory(@RequestBody Object
-    // createCategoryRequestDTO) {
-    // // TODO: Implement in service layer
-    // return ResponseEntity.status(201).build();
-    // }
+    @PostMapping
+    public ResponseEntity<CategoryResponseDTO> createCategory(@RequestBody CreateCategoryRequestDTO requestDTO) {
+        CategoryResponseDTO createdCategory = categoryService.createCategory(requestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/categories/" + createdCategory.getCategoryId()))
+                .body(createdCategory);
+    }
 
     @GetMapping
-    public ResponseEntity<List<?>> getAll() { // Should return List<CategoryResponseDTO>
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<List<CategoryResponseDTO>> getAll() {
+        return ResponseEntity.ok(categoryService.getAllCategories());
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return CategoryResponseDTO
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<CategoryResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(categoryService.getCategoryById(id));
     }
 
 }

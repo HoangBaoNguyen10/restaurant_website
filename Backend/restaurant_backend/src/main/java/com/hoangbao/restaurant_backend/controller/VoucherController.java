@@ -1,38 +1,43 @@
 package com.hoangbao.restaurant_backend.controller;
 
-// import com.hoangbao.restaurant_backend.service.VoucherService;
-// import org.springframework.beans.factory.annotation.Autowired;
+import com.hoangbao.restaurant_backend.dto.CreateVoucherRequestDTO;
+import com.hoangbao.restaurant_backend.dto.VoucherResponseDTO;
+import com.hoangbao.restaurant_backend.service.VoucherService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
+import java.net.URI;
 import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/vouchers")
+@CrossOrigin(origins = "*")
 public class VoucherController {
 
-    // @Autowired
-    // private VoucherService voucherService;
+    private final VoucherService voucherService;
 
-    // TODO: Create DTOs for Voucher
+    @Autowired
+    public VoucherController(VoucherService voucherService) {
+        this.voucherService = voucherService;
+    }
 
-    // @PostMapping
-    // public ResponseEntity<?> createVoucher(@RequestBody Object
-    // createVoucherRequestDTO) {
-    // // TODO: Implement in service layer
-    // return ResponseEntity.status(201).build();
-    // }
+    @PostMapping
+    public ResponseEntity<VoucherResponseDTO> createVoucher(
+            @RequestBody CreateVoucherRequestDTO createVoucherRequestDTO) {
+        VoucherResponseDTO createdVoucher = voucherService.createVoucher(createVoucherRequestDTO);
+        return ResponseEntity.created(URI.create("/api/v1/vouchers/" + createdVoucher.getVoucherId()))
+                .body(createdVoucher);
+    }
 
     @GetMapping
-    public ResponseEntity<List<?>> getAll() { // Should return List<VoucherResponseDTO>
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<List<VoucherResponseDTO>> getAll() {
+        return ResponseEntity.ok(voucherService.getAll());
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return VoucherResponseDTO
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<VoucherResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(voucherService.getById(id));
     }
 
 }

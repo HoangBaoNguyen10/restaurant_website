@@ -1,7 +1,9 @@
 package com.hoangbao.restaurant_backend.controller;
 
-// import com.hoangbao.restaurant_backend.service.StaffProfileService;
-// import org.springframework.beans.factory.annotation.Autowired;
+import com.hoangbao.restaurant_backend.dto.StaffProfileResponseDTO;
+import com.hoangbao.restaurant_backend.dto.UpdateStaffProfileRequestDTO;
+import com.hoangbao.restaurant_backend.service.StaffProfileService;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
@@ -9,30 +11,31 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/v1/staff-profiles")
+@CrossOrigin(origins = "*")
 public class StaffProfileController {
 
-    // @Autowired
-    // private StaffProfileService staffProfileService;
+    private final StaffProfileService staffProfileService;
 
-    // TODO: Create DTOs for StaffProfile
+    @Autowired
+    public StaffProfileController(StaffProfileService staffProfileService) {
+        this.staffProfileService = staffProfileService;
+    }
 
-    // @PutMapping("/{id}")
-    // public ResponseEntity<?> updateProfile(@PathVariable Integer id, @RequestBody
-    // Object updateProfileRequestDTO) {
-    // // TODO: Implement in service layer
-    // return ResponseEntity.ok().build();
-    // }
+    @PutMapping("/{id}")
+    public ResponseEntity<StaffProfileResponseDTO> updateProfile(@PathVariable Integer id,
+            @RequestBody UpdateStaffProfileRequestDTO updateProfileRequestDTO) {
+        StaffProfileResponseDTO updatedProfile = staffProfileService.updateProfile(id, updateProfileRequestDTO);
+        return ResponseEntity.ok(updatedProfile);
+    }
 
     @GetMapping
-    public ResponseEntity<List<?>> getAll() { // Should return List<StaffProfileResponseDTO>
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<List<StaffProfileResponseDTO>> getAll() {
+        return ResponseEntity.ok(staffProfileService.getAll());
     }
 
     @GetMapping("/{id}")
-    public ResponseEntity<?> getById(@PathVariable Integer id) { // Should return StaffProfileResponseDTO
-        // TODO: Chuyển đổi sang DTO
-        return ResponseEntity.ok().build();
+    public ResponseEntity<StaffProfileResponseDTO> getById(@PathVariable Integer id) {
+        return ResponseEntity.ok(staffProfileService.getById(id));
     }
 
 }
